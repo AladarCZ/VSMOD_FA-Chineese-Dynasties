@@ -1,0 +1,1396 @@
+{
+	"code": "scalelegs",
+	"variantgroups": [
+		{ "code": "version", "states": ["song", "jin"] },
+		{ "code": "metal", "states": ["iron", "meteoriciron", "steel"] }
+	],
+	"maxstacksize": 1,
+	"attributes": {},
+	"durabilityByType": {
+		"*song-iron": 5500,
+		"*song-meteoriciron": 5800,
+		"*song-steel": 7500,
+		"*jin-iron": 3500,
+		"*jin-meteoriciron": 4500,
+		"*jin-steel": 6000
+	},
+	"renderAlphaTest": 0.25,
+	"storageFlags": 128,
+	"behaviorsByType": {
+		"*song-iron": [
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverlegs", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "striplegs", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "decorationlegs", "states": ["none", "lacinia", "bear", "wolf"] },
+						{ "code": "colorlegs", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": {
+						"forgottenarmory": [
+							"coverlegs-none::striplegs-none::decorationlegs-none::colorlegs-none"
+						]
+					},
+					"allowedvariants": [
+						"decorationlegs-none::colorlegs-none",
+						"decorationlegs-bear::colorlegs-black",
+						"decorationlegs-bear::colorlegs-brown",
+						"decorationlegs-bear::colorlegs-white",
+						"decorationlegs-wolf::colorlegs-black",
+						"decorationlegs-wolf::colorlegs-brown",
+						"decorationlegs-wolf::colorlegs-white",
+						"decorationlegs-lacinia"
+					],
+					"skipvariants": [
+						"decorationlegs-lacinia::colorlegs-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverlegs-none::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/iron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-none::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/iron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverlegs}"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverlegs}"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-none": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/iron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						},
+						"coverlegs-*": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverlegs}"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalelegs/song/{decorationlegs}legs"
+						}
+					},
+					"warmth": {
+						"decorationlegs-bear::@colorlegs-(black|brown)": 1,
+						"decorationlegs-bear::@colorlegs-white": 1.5,
+						"decorationlegs-wolf::@colorlegs-(black|brown)": 0.5,
+						"decorationlegs-wolf::@colorlegs-white": 1
+					},
+					"protectionModifiers": {
+						"*": {
+							"highDamageTierResistant": true,
+							"protectionTier": 3,
+							"flatDamageReduction": 2.5,
+							"relativeProtection": 0.92
+						}
+					},
+					"statModifiers": {
+						"decorationlegs-bear": {
+							"healingeffectivness": -0.15,
+							"walkSpeed": -0.1,
+							"rangedWeaponsSpeed": -0.1,
+							"rangedWeaponsAcc": -0.1,
+							"hungerrate": 0.15
+						},
+						"*": {
+							"healingeffectivness": -0.15,
+							"walkSpeed": -0.08,
+							"rangedWeaponsSpeed": -0.1,
+							"rangedWeaponsAcc": -0.1,
+							"hungerrate": 0.15
+						}
+					},
+					"visibleDamageEffect": {
+						"*": true
+					},
+					"clothesCategory": {
+						"*": "armorlegs"
+					},
+					"defaultProtLoss": {
+						"*": {
+							"perTierRelativeProtectionLoss": [
+								0.03,
+								0.15
+							],
+							"perTierFlatDamagereductionLoss": [
+								0.1,
+								0.2
+							]
+						}
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": {
+							"*": "armorlegs"
+						}
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							[
+								"Design: {0}",
+								"decorationlegs-{decorationlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Decoration: {0}",
+								"colorlegs-{colorlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Coating: {0}",
+								"coverlegs-{coverlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Trim: {0}",
+								"striplegs-{striplegs}"
+							],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					}
+				}
+			}
+		],
+		"*song-meteoriciron": [
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverlegs", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "striplegs", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "decorationlegs", "states": ["none", "lacinia", "bear", "wolf"] },
+						{ "code": "colorlegs", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": {
+						"forgottenarmory": [
+							"coverlegs-none::striplegs-none::decorationlegs-none::colorlegs-none"
+						]
+					},
+					"allowedvariants": [
+						"decorationlegs-none::colorlegs-none",
+						"decorationlegs-bear::colorlegs-black",
+						"decorationlegs-bear::colorlegs-brown",
+						"decorationlegs-bear::colorlegs-white",
+						"decorationlegs-wolf::colorlegs-black",
+						"decorationlegs-wolf::colorlegs-brown",
+						"decorationlegs-wolf::colorlegs-white",
+						"decorationlegs-lacinia"
+					],
+					"skipvariants": [
+						"decorationlegs-lacinia::colorlegs-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverlegs-none::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-none::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverlegs}"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverlegs}"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-none": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						},
+						"coverlegs-*": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverlegs}"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalelegs/song/{decorationlegs}legs"
+						}
+					},
+					"warmth": {
+						"decorationlegs-bear::@colorlegs-(black|brown)": 1,
+						"decorationlegs-bear::@colorlegs-white": 1.5,
+						"decorationlegs-wolf::@colorlegs-(black|brown)": 0.5,
+						"decorationlegs-wolf::@colorlegs-white": 1
+					},
+					"protectionModifiers": {
+						"*": {
+							"highDamageTierResistant": true,
+							"protectionTier": 3,
+							"flatDamageReduction": 3,
+							"relativeProtection": 0.93
+						}
+					},
+					"statModifiers": {
+						"decorationlegs-bear": {
+							"healingeffectivness": -0.15,
+							"walkSpeed": -0.1,
+							"rangedWeaponsSpeed": -0.1,
+							"rangedWeaponsAcc": -0.1,
+							"hungerrate": 0.15
+						},
+						"*": {
+							"healingeffectivness": -0.15,
+							"walkSpeed": -0.08,
+							"rangedWeaponsSpeed": -0.1,
+							"rangedWeaponsAcc": -0.1,
+							"hungerrate": 0.15
+						}
+					},
+					"visibleDamageEffect": {
+						"*": true
+					},
+					"clothesCategory": {
+						"*": "armorlegs"
+					},
+					"defaultProtLoss": {
+						"*": {
+							"perTierRelativeProtectionLoss": [
+								0.03,
+								0.15
+							],
+							"perTierFlatDamagereductionLoss": [
+								0.1,
+								0.2
+							]
+						}
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": {
+							"*": "armorlegs"
+						}
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							[
+								"Design: {0}",
+								"decorationlegs-{decorationlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Decoration: {0}",
+								"colorlegs-{colorlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Coating: {0}",
+								"coverlegs-{coverlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Trim: {0}",
+								"striplegs-{striplegs}"
+							],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					}
+				}
+			}
+		],
+		"*song-steel": [
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverlegs", "states": ["bismuth", "blackbronze", "bismuthbronze", "tinbronze", "brass", "copper", "cupronickel", "electrum", "gold", "lead", "meteoriciron", "none", "silver", "uranium", "zinc"] },
+						{ "code": "striplegs", "states": ["bismuth", "blackbronze", "bismuthbronze", "tinbronze", "brass", "copper", "cupronickel", "electrum", "gold", "lead", "meteoriciron", "none", "silver", "uranium", "zinc"] },
+						{ "code": "decorationlegs", "states": ["none", "lacinia", "bear", "wolf"] },
+						{ "code": "colorlegs", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": {
+						"forgottenarmory": [
+							"coverlegs-none::striplegs-none::decorationlegs-none::colorlegs-none"
+						]
+					},
+					"allowedvariants": [
+						"decorationlegs-none::colorlegs-none",
+						"decorationlegs-bear::colorlegs-black",
+						"decorationlegs-bear::colorlegs-brown",
+						"decorationlegs-bear::colorlegs-white",
+						"decorationlegs-wolf::colorlegs-black",
+						"decorationlegs-wolf::colorlegs-brown",
+						"decorationlegs-wolf::colorlegs-white",
+						"decorationlegs-lacinia"
+					],
+					"skipvariants": [
+						"decorationlegs-lacinia::colorlegs-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverlegs-none::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/steel"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-none::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/steel"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverlegs}"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverlegs}"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-none": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/steel"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						},
+						"coverlegs-*": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverlegs}"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalelegs/song/{decorationlegs}legs"
+						}
+					},
+					"warmth": {
+						"decorationlegs-bear::@colorlegs-(black|brown)": 1,
+						"decorationlegs-bear::@colorlegs-white": 1.5,
+						"decorationlegs-wolf::@colorlegs-(black|brown)": 0.5,
+						"decorationlegs-wolf::@colorlegs-white": 1
+					},
+					"protectionModifiers": {
+						"*": {
+							"highDamageTierResistant": true,
+							"protectionTier": 4,
+							"flatDamageReduction": 3.5,
+							"relativeProtection": 0.95
+						}
+					},
+					"statModifiers": {
+						"decorationlegs-bear": {
+							"healingeffectivness": -0.15,
+							"walkSpeed": -0.1,
+							"rangedWeaponsSpeed": -0.1,
+							"rangedWeaponsAcc": -0.1,
+							"hungerrate": 0.15
+						},
+						"*": {
+							"healingeffectivness": -0.15,
+							"walkSpeed": -0.08,
+							"rangedWeaponsSpeed": -0.1,
+							"rangedWeaponsAcc": -0.1,
+							"hungerrate": 0.15
+						}
+					},
+					"visibleDamageEffect": {
+						"*": true
+					},
+					"clothesCategory": {
+						"*": "armorlegs"
+					},
+					"defaultProtLoss": {
+						"*": {
+							"perTierRelativeProtectionLoss": [
+								0.03,
+								0.15
+							],
+							"perTierFlatDamagereductionLoss": [
+								0.1,
+								0.2
+							]
+						}
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": {
+							"*": "armorlegs"
+						}
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							[
+								"Design: {0}",
+								"decorationlegs-{decorationlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Decoration: {0}",
+								"colorlegs-{colorlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Coating: {0}",
+								"coverlegs-{coverlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Trim: {0}",
+								"striplegs-{striplegs}"
+							],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					}
+				}
+			}
+		],
+		"*jin-iron": [
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverlegs", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "striplegs", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "decorationlegs", "states": ["none", "lacinia", "bear", "wolf"] },
+						{ "code": "colorlegs", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": {
+						"forgottenarmory": [
+							"coverlegs-none::striplegs-none::decorationlegs-none::colorlegs-none"
+						]
+					},
+					"allowedvariants": [
+						"decorationlegs-none::colorlegs-none",
+						"decorationlegs-bear::colorlegs-black",
+						"decorationlegs-bear::colorlegs-brown",
+						"decorationlegs-bear::colorlegs-white",
+						"decorationlegs-wolf::colorlegs-black",
+						"decorationlegs-wolf::colorlegs-brown",
+						"decorationlegs-wolf::colorlegs-white",
+						"decorationlegs-lacinia"
+					],
+					"skipvariants": [
+						"decorationlegs-lacinia::colorlegs-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverlegs-none::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/iron"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/iron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-none::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/iron"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/iron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverlegs}"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/iron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverlegs}"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/iron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-none": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/iron"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/iron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						},
+						"coverlegs-*": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverlegs}"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/iron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalelegs/jin/{decorationlegs}legs"
+						}
+					},
+					"warmth": {
+						"decorationlegs-bear::@colorlegs-(black|brown)": 1,
+						"decorationlegs-bear::@colorlegs-white": 1.5,
+						"decorationlegs-wolf::@colorlegs-(black|brown)": 0.5,
+						"decorationlegs-wolf::@colorlegs-white": 1
+					},
+					"protectionModifiers": {
+						"*": {
+							"highDamageTierResistant": true,
+							"protectionTier": 3,
+							"flatDamageReduction": 2,
+							"relativeProtection": 0.9
+						}
+					},
+					"statModifiers": {
+						"decorationlegs-bear": {
+							"healingeffectivness": -0.12,
+							"walkSpeed": -0.07,
+							"rangedWeaponsSpeed": -0.10,
+							"rangedWeaponsAcc": -0.05,
+							"hungerrate": 0.1
+						},
+						"*": {
+							"healingeffectivness": -0.12,
+							"walkSpeed": -0.05,
+							"rangedWeaponsSpeed": -0.10,
+							"rangedWeaponsAcc": -0.05,
+							"hungerrate": 0.1
+						}
+					},
+					"visibleDamageEffect": {
+						"*": true
+					},
+					"clothesCategory": {
+						"*": "armorlegs"
+					},
+					"defaultProtLoss": {
+						"*": {
+							"perTierRelativeProtectionLoss": [
+								0.03,
+								0.15
+							],
+							"perTierFlatDamagereductionLoss": [
+								0.1,
+								0.2
+							]
+						}
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": {
+							"*": "armorlegs"
+						}
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							[
+								"Design: {0}",
+								"decorationlegs-{decorationlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Decoration: {0}",
+								"colorlegs-{colorlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Coating: {0}",
+								"coverlegs-{coverlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Trim: {0}",
+								"striplegs-{striplegs}"
+							],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					}
+				}
+			}
+		],
+		"*jin-meteoriciron": [
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverlegs", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "striplegs", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "decorationlegs", "states": ["none", "lacinia", "bear", "wolf"] },
+						{ "code": "colorlegs", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": {
+						"forgottenarmory": [
+							"coverlegs-none::striplegs-none::decorationlegs-none::colorlegs-none"
+						]
+					},
+					"allowedvariants": [
+						"decorationlegs-none::colorlegs-none",
+						"decorationlegs-bear::colorlegs-black",
+						"decorationlegs-bear::colorlegs-brown",
+						"decorationlegs-bear::colorlegs-white",
+						"decorationlegs-wolf::colorlegs-black",
+						"decorationlegs-wolf::colorlegs-brown",
+						"decorationlegs-wolf::colorlegs-white",
+						"decorationlegs-lacinia"
+					],
+					"skipvariants": [
+						"decorationlegs-lacinia::colorlegs-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverlegs-none::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/meteoriciron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-none::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/meteoriciron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverlegs}"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/meteoriciron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverlegs}"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/meteoriciron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-none": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/meteoriciron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						},
+						"coverlegs-*": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverlegs}"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/meteoriciron"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalelegs/jin/{decorationlegs}legs"
+						}
+					},
+					"warmth": {
+						"decorationlegs-bear::@colorlegs-(black|brown)": 1,
+						"decorationlegs-bear::@colorlegs-white": 1.5,
+						"decorationlegs-wolf::@colorlegs-(black|brown)": 0.5,
+						"decorationlegs-wolf::@colorlegs-white": 1
+					},
+					"protectionModifiers": {
+						"*": {
+							"highDamageTierResistant": true,
+							"protectionTier": 3,
+							"flatDamageReduction": 2.5,
+							"relativeProtection": 0.91
+						}
+					},
+					"statModifiers": {
+						"decorationlegs-bear": {
+							"healingeffectivness": -0.12,
+							"walkSpeed": -0.07,
+							"rangedWeaponsSpeed": -0.10,
+							"rangedWeaponsAcc": -0.05,
+							"hungerrate": 0.1
+						},
+						"*": {
+							"healingeffectivness": -0.12,
+							"walkSpeed": -0.05,
+							"rangedWeaponsSpeed": -0.10,
+							"rangedWeaponsAcc": -0.05,
+							"hungerrate": 0.1
+						}
+					},
+					"visibleDamageEffect": {
+						"*": true
+					},
+					"clothesCategory": {
+						"*": "armorlegs"
+					},
+					"defaultProtLoss": {
+						"*": {
+							"perTierRelativeProtectionLoss": [
+								0.03,
+								0.15
+							],
+							"perTierFlatDamagereductionLoss": [
+								0.1,
+								0.2
+							]
+						}
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": {
+							"*": "armorlegs"
+						}
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							[
+								"Design: {0}",
+								"decorationlegs-{decorationlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Decoration: {0}",
+								"colorlegs-{colorlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Coating: {0}",
+								"coverlegs-{coverlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Trim: {0}",
+								"striplegs-{striplegs}"
+							],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					}
+				}
+			}
+		],
+		"*jin-steel": [
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverlegs", "states": ["bismuth", "blackbronze", "bismuthbronze", "tinbronze", "brass", "copper", "cupronickel", "electrum", "gold", "lead", "meteoriciron", "none", "silver", "uranium", "zinc"] },
+						{ "code": "striplegs", "states": ["bismuth", "blackbronze", "bismuthbronze", "tinbronze", "brass", "copper", "cupronickel", "electrum", "gold", "lead", "meteoriciron", "none", "silver", "uranium", "zinc"] },
+						{ "code": "decorationlegs", "states": ["none", "lacinia", "bear", "wolf"] },
+						{ "code": "colorlegs", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": {
+						"forgottenarmory": [
+							"coverlegs-none::striplegs-none::decorationlegs-none::colorlegs-none"
+						]
+					},
+					"allowedvariants": [
+						"decorationlegs-none::colorlegs-none",
+						"decorationlegs-bear::colorlegs-black",
+						"decorationlegs-bear::colorlegs-brown",
+						"decorationlegs-bear::colorlegs-white",
+						"decorationlegs-wolf::colorlegs-black",
+						"decorationlegs-wolf::colorlegs-brown",
+						"decorationlegs-wolf::colorlegs-white",
+						"decorationlegs-lacinia"
+					],
+					"skipvariants": [
+						"decorationlegs-lacinia::colorlegs-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverlegs-none::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/steel"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/steel"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-none::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/steel"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/steel"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-bear": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverlegs}"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/steel"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/bear/{colorlegs}"
+							}
+						},
+						"coverlegs-*::decorationlegs-wolf": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverlegs}"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/steel"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:armor/entity/wolf/{colorlegs}"
+							}
+						},
+						"coverlegs-none": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/base/scale/steel"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/steel"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						},
+						"coverlegs-*": {
+							"seraph": {
+								"base": "game:block/transparent"
+							},
+							"baselegs": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverlegs}"
+							},
+							"peltlegs": {
+								"base": "fadynasties:armor/entity/dynasties/pelts/steel"
+							},
+							"striplegs": {
+								"base": "facore:armor/entity/trim/{striplegs}"
+							},
+							"colorlegs": {
+								"base": "facore:block/decorations/legs/{colorlegs}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalelegs/jin/{decorationlegs}legs"
+						}
+					},
+					"warmth": {
+						"decorationlegs-bear::@colorlegs-(black|brown)": 1,
+						"decorationlegs-bear::@colorlegs-white": 1.5,
+						"decorationlegs-wolf::@colorlegs-(black|brown)": 0.5,
+						"decorationlegs-wolf::@colorlegs-white": 1
+					},
+					"protectionModifiers": {
+						"*": {
+							"highDamageTierResistant": true,
+							"protectionTier": 4,
+							"flatDamageReduction": 3,
+							"relativeProtection": 0.93
+						}
+					},
+					"statModifiers": {
+						"decorationlegs-bear": {
+							"healingeffectivness": -0.12,
+							"walkSpeed": -0.07,
+							"rangedWeaponsSpeed": -0.10,
+							"rangedWeaponsAcc": -0.05,
+							"hungerrate": 0.1
+						},
+						"*": {
+							"healingeffectivness": -0.12,
+							"walkSpeed": -0.05,
+							"rangedWeaponsSpeed": -0.10,
+							"rangedWeaponsAcc": -0.05,
+							"hungerrate": 0.1
+						}
+					},
+					"visibleDamageEffect": {
+						"*": true
+					},
+					"clothesCategory": {
+						"*": "armorlegs"
+					},
+					"defaultProtLoss": {
+						"*": {
+							"perTierRelativeProtectionLoss": [
+								0.03,
+								0.15
+							],
+							"perTierFlatDamagereductionLoss": [
+								0.1,
+								0.2
+							]
+						}
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": {
+							"*": "armorlegs"
+						}
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							[
+								"Design: {0}",
+								"decorationlegs-{decorationlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Decoration: {0}",
+								"colorlegs-{colorlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Coating: {0}",
+								"coverlegs-{coverlegs}"
+							],
+							"\u003cbr\u003e",
+							[
+								"Trim: {0}",
+								"striplegs-{striplegs}"
+							],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					}
+				}
+			}
+		]
+	},
+	"heldTpIdleAnimation": "holdunderarm",
+	"fpHandTransform": {
+		"translation": {
+			"y": -1.2,
+			"z": -0.5,
+			"x": 0.4
+		},
+		"rotation": {
+			"y": -111,
+			"z": -180,
+			"x": 163
+		},
+		"scale": 2.15,
+		"origin": {
+			"y": 1.6,
+			"z": 0.5,
+			"x": 0.5
+		}
+	},
+	"tpHandTransform": {
+		"translation": {
+			"y": -0.6,
+			"z": -0.4,
+			"x": -0.7
+		},
+		"rotation": {
+			"y": -20,
+			"z": -91,
+			"x": 95
+		},
+		"scale": 0.74,
+		"origin": {
+			"y": 0.7,
+			"z": 0.5,
+			"x": 0.5
+		}
+	},
+	"guiTransform": {
+		"translation": {
+			"y": 0,
+			"z": 0,
+			"x": 1
+		},
+		"rotation": {
+			"y": -46,
+			"z": -180,
+			"x": -26
+		},
+		"scale": 1.25,
+		"origin": {
+			"y": 0.6,
+			"z": 0.5,
+			"x": 0.5
+		}
+	},
+	"groundTransform": {
+		"translation": {
+			"y": 0,
+			"z": 0,
+			"x": 0
+		},
+		"rotation": {
+			"y": 0,
+			"z": 90,
+			"x": 0
+		},
+		"scale": 3.1,
+		"origin": {
+			"y": 1.12,
+			"z": 0.5,
+			"x": 0.34
+		}
+	}
+}

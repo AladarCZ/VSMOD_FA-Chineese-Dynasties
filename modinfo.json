@@ -2,7 +2,11 @@
   "type": "content",
   "modid": "fadynasties",
   "name": "Forgotten Armory Chinese Dynasties",
-  "authors": ["AladarCZ", "Princess Crystal"],
+  "authors": ["AladarCZ"],
   "description": "Mod adding multiple iron and beyond Scale / chain armor variations inspired by the Chinese history",
-  "version": "1.2.5"
+  "version": "2.1.0",
+  "dependencies": {
+    "facore": "1.1.0",
+    "attributerenderinglibrary": "3.2.0"
+  }
 }

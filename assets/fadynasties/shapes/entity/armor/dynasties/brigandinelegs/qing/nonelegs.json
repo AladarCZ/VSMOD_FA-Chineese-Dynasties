@@ -1,0 +1,366 @@
+{
+	"editor": {
+		"backDropShape": "C:/Program Files (x86)/VSModelCreator/seraph-hairless",
+		"collapsedPaths": "Root/ArmorLowerArmL/ArmorHandL/ArmorHandL3/HandLRim/HandLRim6,Root/ArmorLowerLegL/FootL/FootL1/FootRTip,Root/ArmorUpperTorso,Root/ArmorLowerArmL/ArmorHandL/ArmorHandL3/HandLRim/HandLRim4,Root/ArmorLowerArmL/ArmorHandL/ArmorHandL3/KneeLRim,Root/LineUpSideR,Root/ArmorCoatL,Root/LineDownBackR,Root/ArmorLowerLegL/Rib6,Root/ArmorLowerLegL,Root/ArmorHelmet,Root/ArmorLowerLegL/BootRim,Root/ArmorLowerLegL/LineDownBackL,Root/ArmorLowerTorso,Root/ArmorLowerLegR,Root/ArmorLowerLegL/Rib11,Root/ArmorUpperArmR,Root/ArmorUpperArmL,Root/ArmorCoatR,Root/ArmorLowerArmL/ArmorHandL/ArmorHandL3/HandLRim/HandLRim2,Root/ArmorLowerLegL/BootRim13",
+		"allAngles": true,
+		"entityTextureMode": true
+	},
+	"textureWidth": 64,
+	"textureHeight": 64,
+	"textureSizes": {
+		"metal": [64,64]
+	},
+	"textures": {
+		"metal": "fadynasties:armor/entity/dynasties/base/brigandine/qing/steel"
+	},
+	"elements": [
+		{
+			"name": "ArmorUpperLegR",
+			"stepParentName": "UpperFootR",
+			"from": [ -0.39, -1.5, -0.1 ],
+			"to": [ 4.21, 9.5, 3.7 ],
+			"uv": [ 0.0, 7.0 ],
+			"rotationOrigin": [ -0.4, -1.5, -0.1 ],
+			"faces": {
+				"north": { "texture": "#metal", "uv": [ 0.0, 10.5, 4.5, 21.5 ] },
+				"east": { "texture": "#metal", "uv": [ 4.5, 10.5, 8.0, 21.5 ] },
+				"south": { "texture": "#metal", "uv": [ 8.0, 10.5, 12.5, 21.5 ] },
+				"west": { "texture": "#metal", "uv": [ 12.5, 10.5, 16.0, 21.5 ] },
+				"up": { "texture": "#metal", "uv": [ 0.0, 7.0, 4.5, 10.5 ] },
+				"down": { "texture": "#metal", "uv": [ 4.5, 7.0, 9.0, 10.5 ] }
+			}
+		},
+		{
+			"name": "ArmorUpperLegL",
+			"stepParentName": "UpperFootL",
+			"from": [ -0.39, -1.5, -0.5 ],
+			"to": [ 4.21, 9.5, 3.3 ],
+			"uv": [ 0.0, 7.0 ],
+			"rotationOrigin": [ -0.4, -1.5, -0.5 ],
+			"faces": {
+				"north": { "texture": "#metal", "uv": [ 0.0, 10.5, 4.5, 21.5 ], "windMode": [-1,-1,-1,-1], "windData": [0,1,1,0] },
+				"east": { "texture": "#metal", "uv": [ 4.5, 10.5, 8.0, 21.5 ] },
+				"south": { "texture": "#metal", "uv": [ 8.0, 10.5, 12.5, 21.5 ] },
+				"west": { "texture": "#metal", "uv": [ 12.5, 10.5, 16.0, 21.5 ] },
+				"up": { "texture": "#metal", "uv": [ 0.0, 7.0, 4.5, 10.5 ] },
+				"down": { "texture": "#metal", "uv": [ 4.5, 7.0, 9.0, 10.5 ] }
+			}
+		},
+		{
+			"name": "ArmorLowerLegR",
+			"stepParentName": "LowerFootR",
+			"from": [ -0.3, 0.0, -0.3 ],
+			"to": [ 4.2, 9.5, 3.4 ],
+			"autoUnwrap": false,
+			"uv": [ 0.0, 22.0 ],
+			"rotationOrigin": [ -0.3, 0.0, -0.45 ],
+			"faces": {
+				"north": { "texture": "#metal", "uv": [ 0.0, 25.5, 4.5, 35.0 ] },
+				"east": { "texture": "#metal", "uv": [ 4.5, 25.5, 8.0, 35.0 ] },
+				"south": { "texture": "#metal", "uv": [ 8.0, 25.5, 12.5, 35.0 ] },
+				"west": { "texture": "#metal", "uv": [ 12.5, 25.5, 16.0, 35.0 ] },
+				"up": { "texture": "#metal", "uv": [ 5.5, 2.5, 10.0, 6.0 ] },
+				"down": { "texture": "#metal", "uv": [ 5.5, 2.5, 10.0, 6.0 ] }
+			},
+			"children": [
+				{
+					"name": "ArmorKneeR",
+					"from": [ -0.4, 3.8, 0.3 ],
+					"to": [ 0.8, 5.8, 3.3 ],
+					"unwrapMode": 4,
+					"uv": [ 47.5, 5.0 ],
+					"rotationOrigin": [ -0.4, 3.8, 0.3 ],
+					"faces": {
+						"north": { "texture": "#metal", "uv": [ 47.5, 6.0, 48.5, 8.0 ] },
+						"east": { "texture": "#metal", "uv": [ 52.5, 6.0, 55.5, 8.0 ] },
+						"south": { "texture": "#metal", "uv": [ 51.5, 6.0, 52.5, 8.0 ] },
+						"west": { "texture": "#metal", "uv": [ 48.5, 6.0, 51.5, 8.0 ] },
+						"up": { "texture": "#metal", "uv": [ 48.5, 5.0, 51.5, 6.0 ], "rotation": 90 },
+						"down": { "texture": "#metal", "uv": [ 48.5, 8.0, 51.5, 9.0 ], "rotation": 90 }
+					}
+				},
+				{
+					"name": "FootR",
+					"from": [ -0.3, -0.1, -0.1 ],
+					"to": [ 4.8, 2.4, 3.8 ],
+					"autoUnwrap": false,
+					"uv": [ 13.5, 29.0 ],
+					"rotationOrigin": [ -0.3, -0.1, -0.1 ],
+					"faces": {
+						"north": { "texture": "#metal", "uv": [ 13.5, 32.5, 18.5, 35.0 ] },
+						"east": { "texture": "#metal", "uv": [ 18.5, 32.5, 22.0, 35.0 ] },
+						"south": { "texture": "#metal", "uv": [ 22.0, 32.5, 27.0, 35.0 ] },
+						"west": { "texture": "#metal", "uv": [ 27.0, 32.5, 30.5, 35.0 ] },
+						"up": { "texture": "#metal", "uv": [ 13.5, 29.0, 18.5, 32.5 ] },
+						"down": { "texture": "#metal", "uv": [ 31.5, 2.5, 36.5, 6.0 ] }
+					},
+					"children": [
+						{
+							"name": "FootR1",
+							"from": [ -1.9, 0.0, 0.7 ],
+							"to": [ 0.0, 2.0, 3.2 ],
+							"uv": [ 29.5, 6.5 ],
+							"rotationOrigin": [ -1.9, 0.0, 0.7 ],
+							"faces": {
+								"north": { "texture": "#metal", "uv": [ 29.5, 9.0, 31.0, 11.0 ] },
+								"east": { "texture": "#metal", "uv": [ 31.0, 9.0, 33.5, 11.0 ] },
+								"south": { "texture": "#metal", "uv": [ 33.5, 9.0, 35.0, 11.0 ] },
+								"west": { "texture": "#metal", "uv": [ 35.0, 9.0, 37.5, 11.0 ] },
+								"up": { "texture": "#metal", "uv": [ 29.5, 6.5, 31.0, 9.0 ] },
+								"down": { "texture": "#metal", "uv": [ 31.0, 6.5, 32.5, 9.0 ] }
+							},
+							"children": [
+								{
+									"name": "FootRTip",
+									"from": [ -0.5, 0.0, 0.4 ],
+									"to": [ 0.5, 1.6, 2.1 ],
+									"uv": [ 32.0, 4.0 ],
+									"rotationOrigin": [ -0.5, 0.0, 0.4 ],
+									"faces": {
+										"north": { "texture": "#metal", "uv": [ 32.0, 5.5, 33.0, 7.0 ] },
+										"east": { "texture": "#metal", "uv": [ 33.0, 5.5, 34.5, 7.0 ] },
+										"south": { "texture": "#metal", "uv": [ 34.5, 5.5, 35.5, 7.0 ] },
+										"west": { "texture": "#metal", "uv": [ 35.5, 5.5, 37.0, 7.0 ] },
+										"up": { "texture": "#metal", "uv": [ 32.0, 4.0, 33.0, 5.5 ] },
+										"down": { "texture": "#metal", "uv": [ 33.0, 4.0, 34.0, 5.5 ] }
+									},
+									"children": [
+										{
+											"name": "FootRTip2",
+											"from": [ -1.0, 0.0, 0.1 ],
+											"to": [ 0.0, 1.6, 1.6 ],
+											"uv": [ 31.0, 3.0 ],
+											"rotationOrigin": [ 0.0, 1.6, 0.1 ],
+											"rotationZ": 30.0,
+											"faces": {
+												"north": { "texture": "#metal", "uv": [ 31.0, 4.5, 32.0, 6.0 ] },
+												"east": { "texture": "#metal", "uv": [ 32.0, 4.5, 33.5, 6.0 ] },
+												"south": { "texture": "#metal", "uv": [ 33.5, 4.5, 34.5, 6.0 ] },
+												"west": { "texture": "#metal", "uv": [ 34.5, 4.5, 36.0, 6.0 ] },
+												"up": { "texture": "#metal", "uv": [ 31.0, 3.0, 32.0, 4.5 ] },
+												"down": { "texture": "#metal", "uv": [ 32.0, 3.0, 33.0, 4.5 ] }
+											}
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "ShinR1",
+					"from": [ -0.2288, 2.4392, 0.75 ],
+					"to": [ 0.3712, 4.4392, 1.85 ],
+					"uv": [ 50.5, 3.0 ],
+					"rotationOrigin": [ -0.2288, 2.4392, 0.7479 ],
+					"rotationY": -10.0,
+					"faces": {
+						"north": { "texture": "#metal", "uv": [ 50.5, 4.0, 51.0, 6.0 ] },
+						"east": { "texture": "#metal", "uv": [ 51.0, 4.0, 52.0, 6.0 ] },
+						"south": { "texture": "#metal", "uv": [ 52.0, 4.0, 52.5, 6.0 ] },
+						"west": { "texture": "#metal", "uv": [ 52.5, 4.0, 53.5, 6.0 ] },
+						"up": { "texture": "#metal", "uv": [ 50.5, 3.0, 51.0, 4.0 ] },
+						"down": { "texture": "#metal", "uv": [ 51.0, 3.0, 51.5, 4.0 ] }
+					},
+					"children": [
+						{
+							"name": "ShinR2",
+							"from": [ 0.3642, -0.0191, 0.9681 ],
+							"to": [ 0.9642, 1.9809, 2.0681 ],
+							"uv": [ 51.0, 3.5 ],
+							"rotationOrigin": [ 0.3642, -0.0191, 2.0681 ],
+							"rotationY": 20.0,
+							"faces": {
+								"north": { "texture": "#metal", "uv": [ 51.0, 4.5, 51.5, 6.5 ] },
+								"east": { "texture": "#metal", "uv": [ 51.5, 4.5, 52.5, 6.5 ] },
+								"south": { "texture": "#metal", "uv": [ 52.5, 4.5, 53.0, 6.5 ] },
+								"west": { "texture": "#metal", "uv": [ 53.0, 4.5, 54.0, 6.5 ] },
+								"up": { "texture": "#metal", "uv": [ 51.0, 3.5, 51.5, 4.5 ] },
+								"down": { "texture": "#metal", "uv": [ 51.5, 3.5, 52.0, 4.5 ] }
+							}
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "ArmorLowerLegL",
+			"stepParentName": "LowerFootL",
+			"from": [ -0.3, 0.0, -0.4 ],
+			"to": [ 4.2, 9.5, 3.3 ],
+			"autoUnwrap": false,
+			"uv": [ 0.0, 22.0 ],
+			"rotationOrigin": [ 5.7212, 0.0, -0.4 ],
+			"rotationZ": 0.0026,
+			"faces": {
+				"north": { "texture": "#metal", "uv": [ 0.0, 25.5, 4.5, 35.0 ] },
+				"east": { "texture": "#metal", "uv": [ 4.5, 25.5, 8.0, 35.0 ] },
+				"south": { "texture": "#metal", "uv": [ 8.0, 25.5, 12.5, 35.0 ] },
+				"west": { "texture": "#metal", "uv": [ 12.5, 25.5, 16.0, 35.0 ] },
+				"up": { "texture": "#metal", "uv": [ 5.5, 2.5, 10.0, 6.0 ] },
+				"down": { "texture": "#metal", "uv": [ 5.5, 2.5, 10.0, 6.0 ] }
+			},
+			"children": [
+				{
+					"name": "ArmorKneeL",
+					"from": [ -0.4, 3.8, 0.4 ],
+					"to": [ 0.8, 5.8, 3.4 ],
+					"unwrapMode": 4,
+					"uv": [ 52.0, 5.0 ],
+					"rotationOrigin": [ -0.4, 3.8, 0.4 ],
+					"faces": {
+						"north": { "texture": "#metal", "uv": [ 52.0, 6.0, 53.0, 8.0 ] },
+						"east": { "texture": "#metal", "uv": [ 57.0, 6.0, 60.0, 8.0 ] },
+						"south": { "texture": "#metal", "uv": [ 56.0, 6.0, 57.0, 8.0 ] },
+						"west": { "texture": "#metal", "uv": [ 53.0, 6.0, 56.0, 8.0 ] },
+						"up": { "texture": "#metal", "uv": [ 53.0, 5.0, 56.0, 6.0 ], "rotation": 90 },
+						"down": { "texture": "#metal", "uv": [ 53.0, 8.0, 56.0, 9.0 ], "rotation": 90 }
+					},
+					"children": [
+						{
+							"name": "KneeRRimOrigin",
+							"from": [ 0.0, 1.0, -2.2 ],
+							"to": [ 0.0, 1.0, -2.2 ],
+							"uv": [ 2.5, 1.0 ],
+							"rotationOrigin": [ 0.0, 1.0, -2.2 ],
+							"rotationY": 90.0,
+							"rotationZ": -7.0,
+							"faces": {
+								"north": { "texture": "#metal", "uv": [ 2.5, 1.5, 3.0, 2.0 ] },
+								"east": { "texture": "#metal", "uv": [ 3.0, 1.5, 3.5, 2.0 ] },
+								"south": { "texture": "#metal", "uv": [ 3.5, 1.5, 4.0, 2.0 ] },
+								"west": { "texture": "#metal", "uv": [ 4.0, 1.5, 4.5, 2.0 ] },
+								"up": { "texture": "#metal", "uv": [ 2.5, 1.0, 3.0, 1.5 ] },
+								"down": { "texture": "#metal", "uv": [ 3.0, 1.0, 3.5, 1.5 ] }
+							}
+						}
+					]
+				},
+				{
+					"name": "FootL",
+					"from": [ -0.4, -0.1, -0.1 ],
+					"to": [ 4.8, 2.4, 3.8 ],
+					"autoUnwrap": false,
+					"uv": [ 13.0, 29.0 ],
+					"rotationOrigin": [ -0.4, -0.1, -0.1 ],
+					"faces": {
+						"north": { "texture": "#metal", "uv": [ 13.0, 32.5, 18.0, 35.0 ] },
+						"east": { "texture": "#metal", "uv": [ 18.0, 32.5, 21.5, 35.0 ] },
+						"south": { "texture": "#metal", "uv": [ 21.5, 32.5, 26.5, 35.0 ] },
+						"west": { "texture": "#metal", "uv": [ 26.5, 32.5, 30.0, 35.0 ] },
+						"up": { "texture": "#metal", "uv": [ 13.0, 29.0, 18.0, 32.5 ] },
+						"down": { "texture": "#metal", "uv": [ 31.5, 3.5, 36.5, 7.0 ] }
+					},
+					"children": [
+						{
+							"name": "FootL1",
+							"from": [ -1.9, 0.0, 0.7 ],
+							"to": [ 0.0, 2.0, 3.2 ],
+							"uv": [ 29.5, 6.5 ],
+							"rotationOrigin": [ -0.5, 0.0, 0.0 ],
+							"faces": {
+								"north": { "texture": "#metal", "uv": [ 29.5, 9.0, 31.0, 11.0 ] },
+								"east": { "texture": "#metal", "uv": [ 31.0, 9.0, 33.5, 11.0 ] },
+								"south": { "texture": "#metal", "uv": [ 33.5, 9.0, 35.0, 11.0 ] },
+								"west": { "texture": "#metal", "uv": [ 35.0, 9.0, 37.5, 11.0 ] },
+								"up": { "texture": "#metal", "uv": [ 29.5, 6.5, 31.0, 9.0 ] },
+								"down": { "texture": "#metal", "uv": [ 31.0, 6.5, 32.5, 9.0 ] }
+							},
+							"children": [
+								{
+									"name": "FootLTip",
+									"from": [ -0.5, 0.0, 0.4 ],
+									"to": [ 0.5, 1.6, 2.1 ],
+									"uv": [ 31.5, 2.5 ],
+									"rotationOrigin": [ -0.5, 0.0, 0.4 ],
+									"faces": {
+										"north": { "texture": "#metal", "uv": [ 31.5, 4.0, 32.5, 5.5 ] },
+										"east": { "texture": "#metal", "uv": [ 32.5, 4.0, 34.0, 5.5 ] },
+										"south": { "texture": "#metal", "uv": [ 34.0, 4.0, 35.0, 5.5 ] },
+										"west": { "texture": "#metal", "uv": [ 35.0, 4.0, 36.5, 5.5 ] },
+										"up": { "texture": "#metal", "uv": [ 31.5, 2.5, 32.5, 4.0 ] },
+										"down": { "texture": "#metal", "uv": [ 32.5, 2.5, 33.5, 4.0 ] }
+									}
+								},
+								{
+									"name": "FootLTip2",
+									"from": [ -1.5, 0.0, 0.5 ],
+									"to": [ -0.5, 1.6, 2.0 ],
+									"uv": [ 30.5, 3.0 ],
+									"rotationOrigin": [ -0.5, 1.6, 0.5 ],
+									"rotationZ": 30.0,
+									"faces": {
+										"north": { "texture": "#metal", "uv": [ 30.5, 4.5, 31.5, 6.0 ] },
+										"east": { "texture": "#metal", "uv": [ 31.5, 4.5, 33.0, 6.0 ] },
+										"south": { "texture": "#metal", "uv": [ 33.0, 4.5, 34.0, 6.0 ] },
+										"west": { "texture": "#metal", "uv": [ 34.0, 4.5, 35.5, 6.0 ] },
+										"up": { "texture": "#metal", "uv": [ 30.5, 3.0, 31.5, 4.5 ] },
+										"down": { "texture": "#metal", "uv": [ 31.5, 3.0, 32.5, 4.5 ] }
+									}
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "ShinL1",
+					"from": [ -0.2, 2.4, 0.9 ],
+					"to": [ 0.4, 4.4, 2.0 ],
+					"uv": [ 51.1, 3.0 ],
+					"rotationOrigin": [ -0.2, 2.4, 0.9 ],
+					"rotationY": -10.0,
+					"rotationZ": 3.0,
+					"faces": {
+						"north": { "texture": "#metal", "uv": [ 51.0, 4.0, 51.5, 6.0 ] },
+						"east": { "texture": "#metal", "uv": [ 52.0, 4.0, 53.0, 6.0 ] },
+						"south": { "texture": "#metal", "uv": [ 53.0, 4.0, 53.5, 6.0 ] },
+						"west": { "texture": "#metal", "uv": [ 53.5, 4.0, 54.5, 6.0 ] },
+						"up": { "texture": "#metal", "uv": [ 51.0, 3.0, 51.5, 4.0 ] },
+						"down": { "texture": "#metal", "uv": [ 52.0, 3.0, 52.5, 4.0 ] }
+					},
+					"children": [
+						{
+							"name": "ShinL2",
+							"from": [ 0.3642, -0.0191, 0.9681 ],
+							"to": [ 0.9642, 1.9809, 2.0681 ],
+							"uv": [ 52.0, 4.0 ],
+							"rotationOrigin": [ 0.3642, -0.0191, 2.0681 ],
+							"rotationY": 20.0,
+							"faces": {
+								"north": { "texture": "#metal", "uv": [ 52.0, 5.0, 52.5, 7.0 ] },
+								"east": { "texture": "#metal", "uv": [ 52.5, 5.0, 53.5, 7.0 ] },
+								"south": { "texture": "#metal", "uv": [ 53.5, 5.0, 54.0, 7.0 ] },
+								"west": { "texture": "#metal", "uv": [ 54.0, 5.0, 55.0, 7.0 ] },
+								"up": { "texture": "#metal", "uv": [ 52.0, 4.0, 52.5, 5.0 ] },
+								"down": { "texture": "#metal", "uv": [ 52.5, 4.0, 53.0, 5.0 ] }
+							}
+						}
+					]
+				}
+			]
+		}
+	],
+	"animations": [
+		{
+			"name": "Sprint",
+			"code": "sprint",
+			"quantityframes": 24,
+			"onActivityStopped": "Rewind",
+			"onAnimationEnd": "Repeat",
+			"keyframes": [
+				{
+					"frame": 0,
+					"elements": {
+						"ArmorUpperLegL": { "offsetX": 0.0, "offsetY": -0.3, "offsetZ": 0.0 }
+					}
+				},
+				{
+					"frame": 12,
+					"elements": {
+						"ArmorUpperLegR": { "offsetX": 0.0, "offsetY": -0.2, "offsetZ": 0.0, "rotationX": 0.0, "rotationY": 0.0, "rotationZ": 0.0 }
+					}
+				}
+			]
+		}
+	]
+}

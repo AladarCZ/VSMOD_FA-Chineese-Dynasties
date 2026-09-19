@@ -1,0 +1,608 @@
+[
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalehead-song-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-normal-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Song scale head repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-song-{metal}"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalehead-song-steel"
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-steel"
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Song scale head repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-song-steel"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalebody-song-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-normal-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Song scale body repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalebody-song-{metal}"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalebody-song-steel"
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-steel"
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Song scale body repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalebody-song-steel"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalelegs-song-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-normal-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Song scale legs repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalelegs-song-{metal}"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalelegs-song-steel"
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-steel"
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Song scale legs repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalelegs-song-steel"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalehead-jin-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-normal-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Jin scale head repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-jin-{metal}"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalehead-jin-steel"
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-steel"
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Jin scale head repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-jin-steel"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalebody-jin-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-normal-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Jin scale body repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalebody-jin-{metal}"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalebody-jin-steel"
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-steel"
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Jin scale body repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalebody-jin-steel"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalelegs-jin-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-normal-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Jin scale legs repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalelegs-jin-{metal}"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalelegs-jin-steel"
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-steel"
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Jin scale legs repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalelegs-jin-steel"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalehead-songmasked-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-normal-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Song masked scale head repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-songmasked-{metal}"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:scalehead-songmasked-steel"
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalplate-steel"
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Song masked scale head repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-songmasked-steel"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:brigandinehead-qing-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 6
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-normal-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Qing brigandine head repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinehead-qing-{metal}"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:brigandinehead-qing-steel"
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 6
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Qing brigandine head repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinehead-qing-steel"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:brigandinebody-qing-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 6
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-normal-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Qing brigandine body repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinebody-qing-{metal}"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:brigandinebody-qing-steel"
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 6
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Qing brigandine body repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinebody-qing-steel"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:brigandinelegs-qing-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 6
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-normal-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Qing brigandine legs repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinelegs-qing-{metal}"
+		}
+	},
+	{
+		"ingredientPattern": "AL,P_",
+		"recipeGroup": 2,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:brigandinelegs-qing-steel"
+			},
+			"P": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 6
+			},
+			"L": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain"
+			}
+		},
+		"copyAttributesFrom": "A",
+		"averageDurability": false,
+		"width": 2,
+		"height": 2,
+		"shapeless": true,
+		"name": "Qing brigandine legs repair",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinelegs-qing-steel"
+		}
+	}
+]

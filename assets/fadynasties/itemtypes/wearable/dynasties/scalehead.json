@@ -1,0 +1,1477 @@
+{
+	"code": "scalehead",
+	"variantgroups": [
+		{ "code": "version", "states": ["song", "songmasked", "jin"] },
+		{ "code": "metal", "states": ["iron", "meteoriciron", "steel"] }
+	],
+	"maxstacksize": 1,
+	"attributes": {
+		"groundStorageTransform": {
+			"translation": { "y": 0.9, "z": 3.9, "x": -2.1 },
+			"rotation": { "y": 40, "z": -10, "x": -91 },
+			"scale": 2.45,
+			"origin": { "y": 0, "z": 0, "x": 0 }
+		}
+	},
+	"durabilityByType": { "*song-iron": 5500, "*song-meteoriciron": 5800, "*song-steel": 7500, "*songmasked-iron": 5500, "*songmasked-meteoriciron": 5800, "*songmasked-steel": 7500, "*jin-iron": 3500, "*jin-meteoriciron": 4500, "*jin-steel": 6000 },
+	"renderAlphaTest": 0.25,
+	"storageFlags": 128,
+	"behaviorsByType": {
+		"*song-iron": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverhead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "striphead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "decorationhead", "states": ["none", "communis-pennae", "communis-cauda", "communis-pluma", "communis-crista", "communis-pinna", "communis-transversa", "regalis-crista", "metallicus-laurea", "bear", "wolf"] },
+						{ "code": "colorhead", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["coverhead-none::striphead-none::decorationhead-none::colorhead-none"] },
+					"allowedvariants": [
+						"decorationhead-none::colorhead-none",
+						"decorationhead-bear::colorhead-black",
+						"decorationhead-bear::colorhead-brown",
+						"decorationhead-bear::colorhead-white",
+						"decorationhead-wolf::colorhead-black",
+						"decorationhead-wolf::colorhead-brown",
+						"decorationhead-wolf::colorhead-white",
+						"decorationhead-metallicus-laurea::colorhead-plain",
+						"decorationhead-communis-pennae",
+						"decorationhead-communis-cauda",
+						"decorationhead-communis-pluma",
+						"decorationhead-communis-crista",
+						"decorationhead-communis-pinna",
+						"decorationhead-communis-transversa",
+						"decorationhead-regalis-crista"
+					],
+					"skipvariants": [
+						"decorationhead-communis-pennae::colorhead-none",
+						"decorationhead-communis-cauda::colorhead-none",
+						"decorationhead-communis-pluma::colorhead-none",
+						"decorationhead-communis-crista::colorhead-none",
+						"decorationhead-communis-pinna::colorhead-none",
+						"decorationhead-communis-transversa::colorhead-none",
+						"decorationhead-regalis-crista::colorhead-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverhead-none::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/iron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-none::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/iron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-none": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/iron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						},
+						"coverhead-*": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalehead/song/{decorationhead}head"
+						}
+					},
+					"warmth": { "decorationhead-bear::@colorhead-(black|brown)": 1, "decorationhead-bear::@colorhead-white": 1.5, "decorationhead-wolf::@colorhead-(black|brown)": 0.5, "decorationhead-wolf::@colorhead-white": 1 },
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 2.0, "relativeProtection": 0.9 }
+					},
+					"statModifiers": {
+						"decorationhead-bear": { "healingeffectivness": -0.15, "walkSpeed": -0.1, "rangedWeaponsSpeed": -0.05, "rangedWeaponsAcc": -0.02, "hungerrate": 0.1 },
+						"*": { "healingeffectivness": -0.15, "walkSpeed": -0.08, "rangedWeaponsSpeed": -0.05, "rangedWeaponsAcc": -0.02, "hungerrate": 0.1 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "sidehigh", "sidelow"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Design: {0}", "decorationhead-{decorationhead}"],
+							"\u003cbr\u003e",
+							["Decoration: {0}", "colorhead-{colorhead}"],
+							"\u003cbr\u003e",
+							["Coating: {0}", "coverhead-{coverhead}"],
+							"\u003cbr\u003e",
+							["Trim: {0}", "striphead-{striphead}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+				}
+			}
+		],
+		"*song-meteoriciron": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverhead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "striphead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "decorationhead", "states": ["none", "communis-pennae", "communis-cauda", "communis-pluma", "communis-crista", "communis-pinna", "communis-transversa", "regalis-crista", "metallicus-laurea", "bear", "wolf"] },
+						{ "code": "colorhead", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["coverhead-none::striphead-none::decorationhead-none::colorhead-none"] },
+					"allowedvariants": [
+						"decorationhead-none::colorhead-none",
+						"decorationhead-bear::colorhead-black",
+						"decorationhead-bear::colorhead-brown",
+						"decorationhead-bear::colorhead-white",
+						"decorationhead-wolf::colorhead-black",
+						"decorationhead-wolf::colorhead-brown",
+						"decorationhead-wolf::colorhead-white",
+						"decorationhead-metallicus-laurea::colorhead-plain",
+						"decorationhead-communis-pennae",
+						"decorationhead-communis-cauda",
+						"decorationhead-communis-pluma",
+						"decorationhead-communis-crista",
+						"decorationhead-communis-pinna",
+						"decorationhead-communis-transversa",
+						"decorationhead-regalis-crista"
+					],
+					"skipvariants": [
+						"decorationhead-communis-pennae::colorhead-none",
+						"decorationhead-communis-cauda::colorhead-none",
+						"decorationhead-communis-pluma::colorhead-none",
+						"decorationhead-communis-crista::colorhead-none",
+						"decorationhead-communis-pinna::colorhead-none",
+						"decorationhead-communis-transversa::colorhead-none",
+						"decorationhead-regalis-crista::colorhead-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverhead-none::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-none::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-none": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						},
+						"coverhead-*": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalehead/song/{decorationhead}head"
+						}
+					},
+					"warmth": { "decorationhead-bear::@colorhead-(black|brown)": 1, "decorationhead-bear::@colorhead-white": 1.5, "decorationhead-wolf::@colorhead-(black|brown)": 0.5, "decorationhead-wolf::@colorhead-white": 1 },
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 2.5, "relativeProtection": 0.91 }
+					},
+					"statModifiers": {
+						"decorationhead-bear": { "healingeffectivness": -0.15, "walkSpeed": -0.1, "rangedWeaponsSpeed": -0.05, "rangedWeaponsAcc": -0.02, "hungerrate": 0.1 },
+						"*": { "healingeffectivness": -0.15, "walkSpeed": -0.08, "rangedWeaponsSpeed": -0.05, "rangedWeaponsAcc": -0.02, "hungerrate": 0.1 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "sidehigh", "sidelow"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Design: {0}", "decorationhead-{decorationhead}"],
+							"\u003cbr\u003e",
+							["Decoration: {0}", "colorhead-{colorhead}"],
+							"\u003cbr\u003e",
+							["Coating: {0}", "coverhead-{coverhead}"],
+							"\u003cbr\u003e",
+							["Trim: {0}", "striphead-{striphead}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+				}
+			}
+		],
+		"*song-steel": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverhead", "states": ["bismuth", "blackbronze", "bismuthbronze", "tinbronze", "brass", "copper", "cupronickel", "electrum", "gold", "lead", "meteoriciron", "none", "silver", "uranium", "zinc"] },
+						{ "code": "striphead", "states": ["bismuth", "blackbronze", "bismuthbronze", "tinbronze", "brass", "copper", "cupronickel", "electrum", "gold", "lead", "meteoriciron", "none", "silver", "uranium", "zinc"] },
+						{ "code": "decorationhead", "states": ["none", "communis-pennae", "communis-cauda", "communis-pluma", "communis-crista", "communis-pinna", "communis-transversa", "regalis-crista", "metallicus-laurea", "bear", "wolf"] },
+						{ "code": "colorhead", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["coverhead-none::striphead-none::decorationhead-none::colorhead-none"] },
+					"allowedvariants": [
+						"decorationhead-none::colorhead-none",
+						"decorationhead-bear::colorhead-black",
+						"decorationhead-bear::colorhead-brown",
+						"decorationhead-bear::colorhead-white",
+						"decorationhead-wolf::colorhead-black",
+						"decorationhead-wolf::colorhead-brown",
+						"decorationhead-wolf::colorhead-white",
+						"decorationhead-metallicus-laurea::colorhead-plain",
+						"decorationhead-communis-pennae",
+						"decorationhead-communis-cauda",
+						"decorationhead-communis-pluma",
+						"decorationhead-communis-crista",
+						"decorationhead-communis-pinna",
+						"decorationhead-communis-transversa",
+						"decorationhead-regalis-crista"
+					],
+					"skipvariants": [
+						"decorationhead-communis-pennae::colorhead-none",
+						"decorationhead-communis-cauda::colorhead-none",
+						"decorationhead-communis-pluma::colorhead-none",
+						"decorationhead-communis-crista::colorhead-none",
+						"decorationhead-communis-pinna::colorhead-none",
+						"decorationhead-communis-transversa::colorhead-none",
+						"decorationhead-regalis-crista::colorhead-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverhead-none::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/steel" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-none::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/steel" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-none": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/steel" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						},
+						"coverhead-*": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalehead/song/{decorationhead}head"
+						}
+					},
+					"warmth": { "decorationhead-bear::@colorhead-(black|brown)": 1, "decorationhead-bear::@colorhead-white": 1.5, "decorationhead-wolf::@colorhead-(black|brown)": 0.5, "decorationhead-wolf::@colorhead-white": 1 },
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 4, "flatDamageReduction": 3.0, "relativeProtection": 0.93 }
+					},
+					"statModifiers": {
+						"decorationhead-bear": { "healingeffectivness": -0.15, "walkSpeed": -0.1, "rangedWeaponsSpeed": -0.05, "rangedWeaponsAcc": -0.02, "hungerrate": 0.1 },
+						"*": { "healingeffectivness": -0.15, "walkSpeed": -0.08, "rangedWeaponsSpeed": -0.05, "rangedWeaponsAcc": -0.02, "hungerrate": 0.1 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "sidehigh", "sidelow"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Design: {0}", "decorationhead-{decorationhead}"],
+							"\u003cbr\u003e",
+							["Decoration: {0}", "colorhead-{colorhead}"],
+							"\u003cbr\u003e",
+							["Coating: {0}", "coverhead-{coverhead}"],
+							"\u003cbr\u003e",
+							["Trim: {0}", "striphead-{striphead}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+				}
+			}
+		],
+		"*songmasked-iron": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverhead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "striphead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "decorationhead", "states": ["none", "communis-pennae", "communis-cauda", "communis-pluma", "communis-crista", "communis-pinna", "communis-transversa", "regalis-crista", "metallicus-laurea", "bear", "wolf"] },
+						{ "code": "colorhead", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["coverhead-none::striphead-none::decorationhead-none::colorhead-none"] },
+					"allowedvariants": [
+						"decorationhead-none::colorhead-none",
+						"decorationhead-bear::colorhead-black",
+						"decorationhead-bear::colorhead-brown",
+						"decorationhead-bear::colorhead-white",
+						"decorationhead-wolf::colorhead-black",
+						"decorationhead-wolf::colorhead-brown",
+						"decorationhead-wolf::colorhead-white",
+						"decorationhead-metallicus-laurea::colorhead-plain",
+						"decorationhead-communis-pennae",
+						"decorationhead-communis-cauda",
+						"decorationhead-communis-pluma",
+						"decorationhead-communis-crista",
+						"decorationhead-communis-pinna",
+						"decorationhead-communis-transversa",
+						"decorationhead-regalis-crista"
+					],
+					"skipvariants": [
+						"decorationhead-communis-pennae::colorhead-none",
+						"decorationhead-communis-cauda::colorhead-none",
+						"decorationhead-communis-pluma::colorhead-none",
+						"decorationhead-communis-crista::colorhead-none",
+						"decorationhead-communis-pinna::colorhead-none",
+						"decorationhead-communis-transversa::colorhead-none",
+						"decorationhead-regalis-crista::colorhead-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverhead-none::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/iron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-none::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/iron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-none": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/iron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						},
+						"coverhead-*": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalehead/songmasked/{decorationhead}head"
+						}
+					},
+					"warmth": { "decorationhead-bear::@colorhead-(black|brown)": 1, "decorationhead-bear::@colorhead-white": 1.5, "decorationhead-wolf::@colorhead-(black|brown)": 0.5, "decorationhead-wolf::@colorhead-white": 1 },
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 2.5, "relativeProtection": 0.92 }
+					},
+					"statModifiers": {
+						"decorationhead-bear": { "healingeffectivness": -0.15, "walkSpeed": -0.1, "rangedWeaponsSpeed": -0.1, "rangedWeaponsAcc": -0.1, "hungerrate": 0.15 },
+						"*": { "healingeffectivness": -0.15, "walkSpeed": -0.08, "rangedWeaponsSpeed": -0.1, "rangedWeaponsAcc": -0.1, "hungerrate": 0.15 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Design: {0}", "decorationhead-{decorationhead}"],
+							"\u003cbr\u003e",
+							["Decoration: {0}", "colorhead-{colorhead}"],
+							"\u003cbr\u003e",
+							["Coating: {0}", "coverhead-{coverhead}"],
+							"\u003cbr\u003e",
+							["Trim: {0}", "striphead-{striphead}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+				}
+			}
+		],
+		"*songmasked-meteoriciron": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverhead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "striphead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "decorationhead", "states": ["none", "communis-pennae", "communis-cauda", "communis-pluma", "communis-crista", "communis-pinna", "communis-transversa", "regalis-crista", "metallicus-laurea", "bear", "wolf"] },
+						{ "code": "colorhead", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["coverhead-none::striphead-none::decorationhead-none::colorhead-none"] },
+					"allowedvariants": [
+						"decorationhead-none::colorhead-none",
+						"decorationhead-bear::colorhead-black",
+						"decorationhead-bear::colorhead-brown",
+						"decorationhead-bear::colorhead-white",
+						"decorationhead-wolf::colorhead-black",
+						"decorationhead-wolf::colorhead-brown",
+						"decorationhead-wolf::colorhead-white",
+						"decorationhead-metallicus-laurea::colorhead-plain",
+						"decorationhead-communis-pennae",
+						"decorationhead-communis-cauda",
+						"decorationhead-communis-pluma",
+						"decorationhead-communis-crista",
+						"decorationhead-communis-pinna",
+						"decorationhead-communis-transversa",
+						"decorationhead-regalis-crista"
+					],
+					"skipvariants": [
+						"decorationhead-communis-pennae::colorhead-none",
+						"decorationhead-communis-cauda::colorhead-none",
+						"decorationhead-communis-pluma::colorhead-none",
+						"decorationhead-communis-crista::colorhead-none",
+						"decorationhead-communis-pinna::colorhead-none",
+						"decorationhead-communis-transversa::colorhead-none",
+						"decorationhead-regalis-crista::colorhead-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverhead-none::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-none::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-none": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						},
+						"coverhead-*": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalehead/songmasked/{decorationhead}head"
+						}
+					},
+					"warmth": { "decorationhead-bear::@colorhead-(black|brown)": 1, "decorationhead-bear::@colorhead-white": 1.5, "decorationhead-wolf::@colorhead-(black|brown)": 0.5, "decorationhead-wolf::@colorhead-white": 1 },
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 3, "relativeProtection": 0.93 }
+					},
+					"statModifiers": {
+						"decorationhead-bear": { "healingeffectivness": -0.15, "walkSpeed": -0.1, "rangedWeaponsSpeed": -0.1, "rangedWeaponsAcc": -0.1, "hungerrate": 0.15 },
+						"*": { "healingeffectivness": -0.15, "walkSpeed": -0.08, "rangedWeaponsSpeed": -0.1, "rangedWeaponsAcc": -0.1, "hungerrate": 0.15 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Design: {0}", "decorationhead-{decorationhead}"],
+							"\u003cbr\u003e",
+							["Decoration: {0}", "colorhead-{colorhead}"],
+							"\u003cbr\u003e",
+							["Coating: {0}", "coverhead-{coverhead}"],
+							"\u003cbr\u003e",
+							["Trim: {0}", "striphead-{striphead}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+				}
+			}
+		],
+		"*songmasked-steel": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverhead", "states": ["bismuth", "blackbronze", "bismuthbronze", "tinbronze", "brass", "copper", "cupronickel", "electrum", "gold", "lead", "meteoriciron", "none", "silver", "uranium", "zinc"] },
+						{ "code": "striphead", "states": ["bismuth", "blackbronze", "bismuthbronze", "tinbronze", "brass", "copper", "cupronickel", "electrum", "gold", "lead", "meteoriciron", "none", "silver", "uranium", "zinc"] },
+						{ "code": "decorationhead", "states": ["none", "communis-pennae", "communis-cauda", "communis-pluma", "communis-crista", "communis-pinna", "communis-transversa", "regalis-crista", "metallicus-laurea", "bear", "wolf"] },
+						{ "code": "colorhead", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["coverhead-none::striphead-none::decorationhead-none::colorhead-none"] },
+					"allowedvariants": [
+						"decorationhead-none::colorhead-none",
+						"decorationhead-bear::colorhead-black",
+						"decorationhead-bear::colorhead-brown",
+						"decorationhead-bear::colorhead-white",
+						"decorationhead-wolf::colorhead-black",
+						"decorationhead-wolf::colorhead-brown",
+						"decorationhead-wolf::colorhead-white",
+						"decorationhead-metallicus-laurea::colorhead-plain",
+						"decorationhead-communis-pennae",
+						"decorationhead-communis-cauda",
+						"decorationhead-communis-pluma",
+						"decorationhead-communis-crista",
+						"decorationhead-communis-pinna",
+						"decorationhead-communis-transversa",
+						"decorationhead-regalis-crista"
+					],
+					"skipvariants": [
+						"decorationhead-communis-pennae::colorhead-none",
+						"decorationhead-communis-cauda::colorhead-none",
+						"decorationhead-communis-pluma::colorhead-none",
+						"decorationhead-communis-crista::colorhead-none",
+						"decorationhead-communis-pinna::colorhead-none",
+						"decorationhead-communis-transversa::colorhead-none",
+						"decorationhead-regalis-crista::colorhead-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverhead-none::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/steel" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-none::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/steel" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-none": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/steel" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						},
+						"coverhead-*": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalehead/songmasked/{decorationhead}head"
+						}
+					},
+					"warmth": { "decorationhead-bear::@colorhead-(black|brown)": 1, "decorationhead-bear::@colorhead-white": 1.5, "decorationhead-wolf::@colorhead-(black|brown)": 0.5, "decorationhead-wolf::@colorhead-white": 1 },
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 4, "flatDamageReduction": 3.5, "relativeProtection": 0.95 }
+					},
+					"statModifiers": {
+						"decorationhead-bear": { "healingeffectivness": -0.15, "walkSpeed": -0.1, "rangedWeaponsSpeed": -0.1, "rangedWeaponsAcc": -0.1, "hungerrate": 0.15 },
+						"*": { "healingeffectivness": -0.15, "walkSpeed": -0.08, "rangedWeaponsSpeed": -0.1, "rangedWeaponsAcc": -0.1, "hungerrate": 0.15 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Design: {0}", "decorationhead-{decorationhead}"],
+							"\u003cbr\u003e",
+							["Decoration: {0}", "colorhead-{colorhead}"],
+							"\u003cbr\u003e",
+							["Coating: {0}", "coverhead-{coverhead}"],
+							"\u003cbr\u003e",
+							["Trim: {0}", "striphead-{striphead}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+				}
+			}
+		],
+		"*jin-iron": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverhead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "striphead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "decorationhead", "states": ["none", "communis-pennae", "communis-cauda", "communis-pluma", "communis-crista", "communis-pinna", "communis-transversa", "regalis-crista", "metallicus-laurea", "bear", "wolf"] },
+						{ "code": "colorhead", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["coverhead-none::striphead-none::decorationhead-none::colorhead-none"] },
+					"allowedvariants": [
+						"decorationhead-none::colorhead-none",
+						"decorationhead-bear::colorhead-black",
+						"decorationhead-bear::colorhead-brown",
+						"decorationhead-bear::colorhead-white",
+						"decorationhead-wolf::colorhead-black",
+						"decorationhead-wolf::colorhead-brown",
+						"decorationhead-wolf::colorhead-white",
+						"decorationhead-metallicus-laurea::colorhead-plain",
+						"decorationhead-communis-pennae",
+						"decorationhead-communis-cauda",
+						"decorationhead-communis-pluma",
+						"decorationhead-communis-crista",
+						"decorationhead-communis-pinna",
+						"decorationhead-communis-transversa",
+						"decorationhead-regalis-crista"
+					],
+					"skipvariants": [
+						"decorationhead-communis-pennae::colorhead-none",
+						"decorationhead-communis-cauda::colorhead-none",
+						"decorationhead-communis-pluma::colorhead-none",
+						"decorationhead-communis-crista::colorhead-none",
+						"decorationhead-communis-pinna::colorhead-none",
+						"decorationhead-communis-transversa::colorhead-none",
+						"decorationhead-regalis-crista::colorhead-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverhead-none::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/iron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-none::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/iron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-none": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/iron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						},
+						"coverhead-*": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/iron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalehead/jin/{decorationhead}head"
+						}
+					},
+					"warmth": { "decorationhead-bear::@colorhead-(black|brown)": 1, "decorationhead-bear::@colorhead-white": 1.5, "decorationhead-wolf::@colorhead-(black|brown)": 0.5, "decorationhead-wolf::@colorhead-white": 1 },
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 2, "relativeProtection": 0.9 }
+					},
+					"statModifiers": {
+						"decorationhead-bear": { "healingeffectivness": -0.12, "walkSpeed": -0.07, "rangedWeaponsSpeed": -0.10, "rangedWeaponsAcc": -0.05, "hungerrate": 0.1 },
+						"*": { "healingeffectivness": -0.12, "walkSpeed": -0.05, "rangedWeaponsSpeed": -0.10, "rangedWeaponsAcc": -0.05, "hungerrate": 0.1 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Design: {0}", "decorationhead-{decorationhead}"],
+							"\u003cbr\u003e",
+							["Decoration: {0}", "colorhead-{colorhead}"],
+							"\u003cbr\u003e",
+							["Coating: {0}", "coverhead-{coverhead}"],
+							"\u003cbr\u003e",
+							["Trim: {0}", "striphead-{striphead}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+				}
+			}
+		],
+		"*jin-meteoriciron": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverhead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "striphead", "states": ["bismuth", "brass", "copper", "gold", "lead", "none", "silver"] },
+						{ "code": "decorationhead", "states": ["none", "communis-pennae", "communis-cauda", "communis-pluma", "communis-crista", "communis-pinna", "communis-transversa", "regalis-crista", "metallicus-laurea", "bear", "wolf"] },
+						{ "code": "colorhead", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["coverhead-none::striphead-none::decorationhead-none::colorhead-none"] },
+					"allowedvariants": [
+						"decorationhead-none::colorhead-none",
+						"decorationhead-bear::colorhead-black",
+						"decorationhead-bear::colorhead-brown",
+						"decorationhead-bear::colorhead-white",
+						"decorationhead-wolf::colorhead-black",
+						"decorationhead-wolf::colorhead-brown",
+						"decorationhead-wolf::colorhead-white",
+						"decorationhead-metallicus-laurea::colorhead-plain",
+						"decorationhead-communis-pennae",
+						"decorationhead-communis-cauda",
+						"decorationhead-communis-pluma",
+						"decorationhead-communis-crista",
+						"decorationhead-communis-pinna",
+						"decorationhead-communis-transversa",
+						"decorationhead-regalis-crista"
+					],
+					"skipvariants": [
+						"decorationhead-communis-pennae::colorhead-none",
+						"decorationhead-communis-cauda::colorhead-none",
+						"decorationhead-communis-pluma::colorhead-none",
+						"decorationhead-communis-crista::colorhead-none",
+						"decorationhead-communis-pinna::colorhead-none",
+						"decorationhead-communis-transversa::colorhead-none",
+						"decorationhead-regalis-crista::colorhead-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverhead-none::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-none::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-none": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/meteoriciron" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						},
+						"coverhead-*": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/meteoriciron/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalehead/jin/{decorationhead}head"
+						}
+					},
+					"warmth": { "decorationhead-bear::@colorhead-(black|brown)": 1, "decorationhead-bear::@colorhead-white": 1.5, "decorationhead-wolf::@colorhead-(black|brown)": 0.5, "decorationhead-wolf::@colorhead-white": 1 },
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 2.5, "relativeProtection": 0.91 }
+					},
+					"statModifiers": {
+						"decorationhead-bear": { "healingeffectivness": -0.12, "walkSpeed": -0.07, "rangedWeaponsSpeed": -0.10, "rangedWeaponsAcc": -0.05, "hungerrate": 0.1 },
+						"*": { "healingeffectivness": -0.12, "walkSpeed": -0.05, "rangedWeaponsSpeed": -0.10, "rangedWeaponsAcc": -0.05, "hungerrate": 0.1 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Design: {0}", "decorationhead-{decorationhead}"],
+							"\u003cbr\u003e",
+							["Decoration: {0}", "colorhead-{colorhead}"],
+							"\u003cbr\u003e",
+							["Coating: {0}", "coverhead-{coverhead}"],
+							"\u003cbr\u003e",
+							["Trim: {0}", "striphead-{striphead}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+				}
+			}
+		],
+		"*jin-steel": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "coverhead", "states": ["bismuth", "blackbronze", "bismuthbronze", "tinbronze", "brass", "copper", "cupronickel", "electrum", "gold", "lead", "meteoriciron", "none", "silver", "uranium", "zinc"] },
+						{ "code": "striphead", "states": ["bismuth", "blackbronze", "bismuthbronze", "tinbronze", "brass", "copper", "cupronickel", "electrum", "gold", "lead", "meteoriciron", "none", "silver", "uranium", "zinc"] },
+						{ "code": "decorationhead", "states": ["none", "communis-pennae", "communis-cauda", "communis-pluma", "communis-crista", "communis-pinna", "communis-transversa", "regalis-crista", "metallicus-laurea", "bear", "wolf"] },
+						{ "code": "colorhead", "states": ["none", "red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["coverhead-none::striphead-none::decorationhead-none::colorhead-none"] },
+					"allowedvariants": [
+						"decorationhead-none::colorhead-none",
+						"decorationhead-bear::colorhead-black",
+						"decorationhead-bear::colorhead-brown",
+						"decorationhead-bear::colorhead-white",
+						"decorationhead-wolf::colorhead-black",
+						"decorationhead-wolf::colorhead-brown",
+						"decorationhead-wolf::colorhead-white",
+						"decorationhead-metallicus-laurea::colorhead-plain",
+						"decorationhead-communis-pennae",
+						"decorationhead-communis-cauda",
+						"decorationhead-communis-pluma",
+						"decorationhead-communis-crista",
+						"decorationhead-communis-pinna",
+						"decorationhead-communis-transversa",
+						"decorationhead-regalis-crista"
+					],
+					"skipvariants": [
+						"decorationhead-communis-pennae::colorhead-none",
+						"decorationhead-communis-cauda::colorhead-none",
+						"decorationhead-communis-pluma::colorhead-none",
+						"decorationhead-communis-crista::colorhead-none",
+						"decorationhead-communis-pinna::colorhead-none",
+						"decorationhead-communis-transversa::colorhead-none",
+						"decorationhead-regalis-crista::colorhead-none"
+					]
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"coverhead-none::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/steel" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-none::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/steel" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-bear": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/bear/{colorhead}"
+							}
+						},
+						"coverhead-*::decorationhead-wolf": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:armor/entity/wolf/{colorhead}"
+							}
+						},
+						"coverhead-none": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": { "base": "fadynasties:armor/entity/dynasties/base/scale/steel" },
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						},
+						"coverhead-*": {
+							"seraph": { "base": "game:block/transparent" },
+							"basehead": {
+								"base": "fadynasties:armor/entity/dynasties/cover/steel/scale/{coverhead}"
+							},
+							"striphead": {
+								"base": "facore:armor/entity/trim/{striphead}"
+							},
+							"colorhead": {
+								"base": "facore:block/decorations/head/{colorhead}"
+							}
+						}
+					},
+					"shape": {
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/scalehead/jin/{decorationhead}head"
+						}
+					},
+					"warmth": { "decorationhead-bear::@colorhead-(black|brown)": 1, "decorationhead-bear::@colorhead-white": 1.5, "decorationhead-wolf::@colorhead-(black|brown)": 0.5, "decorationhead-wolf::@colorhead-white": 1 },
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 4, "flatDamageReduction": 3, "relativeProtection": 0.93 }
+					},
+					"statModifiers": {
+						"decorationhead-bear": { "healingeffectivness": -0.12, "walkSpeed": -0.07, "rangedWeaponsSpeed": -0.10, "rangedWeaponsAcc": -0.05, "hungerrate": 0.1 },
+						"*": { "healingeffectivness": -0.12, "walkSpeed": -0.05, "rangedWeaponsSpeed": -0.10, "rangedWeaponsAcc": -0.05, "hungerrate": 0.1 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Design: {0}", "decorationhead-{decorationhead}"],
+							"\u003cbr\u003e",
+							["Decoration: {0}", "colorhead-{colorhead}"],
+							"\u003cbr\u003e",
+							["Coating: {0}", "coverhead-{coverhead}"],
+							"\u003cbr\u003e",
+							["Trim: {0}", "striphead-{striphead}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "hidefacialhair", "sidehigh", "sidelow", "bangs"] }
+				}
+			}
+		]
+	},
+	"heldTpIdleAnimation": "holdunderarm",
+	"fpHandTransform": {
+		"translation": { "y": -1.9, "z": -0.5, "x": 0.4 },
+		"rotation": { "y": -111, "z": -180, "x": 163 },
+		"scale": 2.15,
+		"origin": { "y": 1.7, "z": 0.5, "x": 0.5 }
+	},
+	"tpHandTransform": {
+		"translation": { "y": -2.2, "z": -0.5, "x": -0.82 },
+		"rotation": { "y": 169, "z": 30, "x": 18 },
+		"scale": 0.64,
+		"origin": { "y": 1.7, "z": 0.5, "x": 0.5 }
+	},
+	"guiTransform": {
+		"translation": { "y": 0, "z": 0, "x": 0 },
+		"rotation": { "y": -46, "z": -180, "x": -26 },
+		"scale": 2,
+		"origin": { "y": 1.72, "z": 0.5, "x": 0.6 }
+	},
+	"groundTransform": {
+		"translation": { "y": 0, "z": 0, "x": 0 },
+		"rotation": { "y": 0, "z": 0, "x": 0 },
+		"scale": 3.1,
+		"origin": { "y": 1.71, "z": 0.5, "x": 0.34 }
+	}
+}

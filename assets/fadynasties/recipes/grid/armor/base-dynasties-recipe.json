@@ -1,0 +1,1156 @@
+[
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-head-scale-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"isTool": true,
+				"toolDurabilityCost": 60
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-normal-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Song scale head armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-song-{metal}",
+			"attributes": {
+				"types": {
+					"coverhead": "none",
+					"striphead": "none",
+					"decorationhead": "none",
+					"colorhead": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-steel",
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-head-scale-steel"
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"isTool": true,
+				"toolDurabilityCost": 60
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Song scale head armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-song-steel",
+			"attributes": {
+				"types": {
+					"coverhead": "none",
+					"striphead": "none",
+					"decorationhead": "none",
+					"colorhead": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GAB",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 2
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-head-scale-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"isTool": true,
+				"toolDurabilityCost": 60
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-normal-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Song scale head armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-songmasked-{metal}",
+			"attributes": {
+				"types": {
+					"coverhead": "none",
+					"striphead": "none",
+					"decorationhead": "none",
+					"colorhead": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GAB",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-steel",
+				"quantity": 2
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-head-scale-steel"
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"isTool": true,
+				"toolDurabilityCost": 60
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Song scale head armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-songmasked-steel",
+			"attributes": {
+				"types": {
+					"coverhead": "none",
+					"striphead": "none",
+					"decorationhead": "none",
+					"colorhead": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-body-scale-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 16
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"isTool": true,
+				"toolDurabilityCost": 100
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-normal-plain",
+				"quantity": 8
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Song scale body armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalebody-song-{metal}",
+			"attributes": {
+				"types": {
+					"coverbody": "none",
+					"stripbody": "none",
+					"decorationbody": "none",
+					"colorbody": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-steel",
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-body-scale-steel"
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 16
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"isTool": true,
+				"toolDurabilityCost": 100
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain",
+				"quantity": 8
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Song scale body armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalebody-song-steel",
+			"attributes": {
+				"types": {
+					"coverbody": "none",
+					"stripbody": "none",
+					"decorationbody": "none",
+					"colorbody": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-legs-scale-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"isTool": true,
+				"toolDurabilityCost": 80
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-normal-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Song scale legs armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalelegs-song-{metal}",
+			"attributes": {
+				"types": {
+					"coverlegs": "none",
+					"striplegs": "none",
+					"decorationlegs": "none",
+					"colorlegs": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-steel",
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-legs-scale-steel"
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"isTool": true,
+				"toolDurabilityCost": 80
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Song scale legs armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalelegs-song-steel",
+			"attributes": {
+				"types": {
+					"coverlegs": "none",
+					"striplegs": "none",
+					"decorationlegs": "none",
+					"colorlegs": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-head-scale-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"isTool": true,
+				"toolDurabilityCost": 60
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-normal-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Jin scale head armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-jin-{metal}",
+			"attributes": {
+				"types": {
+					"coverhead": "none",
+					"striphead": "none",
+					"decorationhead": "none",
+					"colorhead": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-steel",
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-head-scale-steel"
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"isTool": true,
+				"toolDurabilityCost": 60
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Jin scale head armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalehead-jin-steel",
+			"attributes": {
+				"types": {
+					"coverhead": "none",
+					"striphead": "none",
+					"decorationhead": "none",
+					"colorhead": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-body-scale-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 16
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"isTool": true,
+				"toolDurabilityCost": 100
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-normal-plain",
+				"quantity": 8
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Jin scale body armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalebody-jin-{metal}",
+			"attributes": {
+				"types": {
+					"coverbody": "none",
+					"stripbody": "none",
+					"decorationbody": "none",
+					"colorbody": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-steel",
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-body-scale-steel"
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 16
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"isTool": true,
+				"toolDurabilityCost": 100
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain",
+				"quantity": 8
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Jin scale body armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalebody-jin-steel",
+			"attributes": {
+				"types": {
+					"coverbody": "none",
+					"stripbody": "none",
+					"decorationbody": "none",
+					"colorbody": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-legs-scale-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"isTool": true,
+				"toolDurabilityCost": 80
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-normal-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Jin scale legs armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalelegs-jin-{metal}",
+			"attributes": {
+				"types": {
+					"coverlegs": "none",
+					"striplegs": "none",
+					"decorationlegs": "none",
+					"colorlegs": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalplate-steel",
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-legs-scale-steel"
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"isTool": true,
+				"toolDurabilityCost": 80
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Jin scale legs armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:scalelegs-jin-steel",
+			"attributes": {
+				"types": {
+					"coverlegs": "none",
+					"striplegs": "none",
+					"decorationlegs": "none",
+					"colorlegs": "none"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-head-brigandine-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"isTool": true,
+				"toolDurabilityCost": 60
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-normal-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Qing Brigandine head armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinehead-qing-{metal}",
+			"attributes": {
+				"types": {
+					"color1head": "plain",
+					"color2head": "plain",
+					"color3head": "plain"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-head-brigandine-steel"
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"isTool": true,
+				"toolDurabilityCost": 60
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Qing Brigandine head armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinehead-qing-steel",
+			"attributes": {
+				"types": {
+					"color1head": "plain",
+					"color2head": "plain",
+					"color3head": "plain"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-body-brigandine-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 16
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"isTool": true,
+				"toolDurabilityCost": 100
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-normal-plain",
+				"quantity": 8
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Qing Brigandine body armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinebody-qing-{metal}",
+			"attributes": {
+				"types": {
+					"color1body": "plain",
+					"color2body": "plain",
+					"color3body": "plain"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-body-brigandine-steel"
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 16
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"isTool": true,
+				"toolDurabilityCost": 100
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain",
+				"quantity": 8
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Qing Brigandine body armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinebody-qing-steel",
+			"attributes": {
+				"types": {
+					"color1body": "plain",
+					"color2body": "plain",
+					"color3body": "plain"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-legs-brigandine-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"]
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"name": "metal",
+				"allowedVariants": ["iron", "meteoriciron"],
+				"isTool": true,
+				"toolDurabilityCost": 80
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-normal-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Qing Brigandine legs armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinelegs-qing-{metal}",
+			"attributes": {
+				"types": {
+					"color1legs": "plain",
+					"color2legs": "plain",
+					"color3legs": "plain"
+				}
+			}
+		}
+	},
+	{
+		"ingredientPattern": "FBF,IEI,GA_",
+		"recipeGroup": 1,
+		"ingredients": {
+			"A": {
+				"type": "item",
+				"code": "fadynasties:fa-dynasties-schematic",
+				"returnedStack": {
+					"type": "item",
+					"code": "fadynasties:fa-dynasties-schematic"
+				}
+			},
+			"B": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 3
+			},
+			"E": {
+				"type": "item",
+				"code": "game:armor-legs-brigandine-steel"
+			},
+			"F": {
+				"type": "item",
+				"code": "game:metalnailsandstrips-steel",
+				"quantity": 8
+			},
+			"G": {
+				"type": "item",
+				"code": "game:hammer-*",
+				"isTool": true,
+				"toolDurabilityCost": 80
+			},
+			"I": {
+				"type": "item",
+				"code": "game:leather-sturdy-plain",
+				"quantity": 4
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "Qing Brigandine legs armor",
+		"output": {
+			"type": "item",
+			"code": "fadynasties:brigandinelegs-qing-steel",
+			"attributes": {
+				"types": {
+					"color1legs": "plain",
+					"color2legs": "plain",
+					"color3legs": "plain"
+				}
+			}
+		}
+	}
+]

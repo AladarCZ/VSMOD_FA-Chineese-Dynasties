@@ -1,0 +1,179 @@
+[
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"op": "addmerge",
+		"path": "/behaviorsByType",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"value": {
+			"*qing-iron": [
+				{ "name": "CombatOverhaul:WearableArmor" },
+				{
+					"name": "CombatOverhaul:Armor",
+					"propertiesByType": {
+						"brigandinehead-qing-iron*": {
+							"Layers": ["Outer"],
+							"Zones": ["Head", "Face", "Neck"],
+							"Resists": {
+								"SlashingAttack": 6,
+								"PiercingAttack": 6,
+								"BluntAttack": 8
+							},
+							"FlatReduction": {},
+							"PlayerStats": {
+								"steadyAim": -0.07,
+								"walkspeed": 0,
+								"manipulationSpeed": 0,
+								"hungerrate": 0.14,
+								"healingeffectivness": -0.05
+							}
+						}
+					}
+				}
+			],
+			"*qing-meteoriciron": [
+				{ "name": "CombatOverhaul:WearableArmor" },
+				{
+					"name": "CombatOverhaul:Armor",
+					"propertiesByType": {
+						"brigandinehead-qing-meteoriciron*": {
+							"Layers": ["Outer"],
+							"Zones": ["Head", "Face", "Neck"],
+							"Resists": {
+								"SlashingAttack": 6,
+								"PiercingAttack": 6,
+								"BluntAttack": 8
+							},
+							"FlatReduction": {},
+							"PlayerStats": {
+								"steadyAim": -0.07,
+								"walkspeed": 0,
+								"manipulationSpeed": 0,
+								"hungerrate": 0.14,
+								"healingeffectivness": -0.05
+							}
+						}
+					}
+				}
+			],
+			"*qing-steel": [
+				{ "name": "CombatOverhaul:WearableArmor" },
+				{
+					"name": "CombatOverhaul:Armor",
+					"propertiesByType": {
+						"brigandinehead-qing-steel*": {
+							"Layers": ["Outer"],
+							"Zones": ["Head", "Face", "Neck"],
+							"Resists": {
+								"SlashingAttack": 7,
+								"PiercingAttack": 7,
+								"BluntAttack": 9
+							},
+							"FlatReduction": {},
+							"PlayerStats": {
+								"steadyAim": -0.07,
+								"walkspeed": 0,
+								"manipulationSpeed": 0,
+								"hungerrate": 0.14,
+								"healingeffectivness": -0.05
+							}
+						}
+					}
+				}
+			]
+		}
+	},
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"op": "replace",
+		"path": "/durabilityByType",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"value": {
+			"brigandinehead-qing-iron*": 2300,
+			"brigandinehead-qing-meteoriciron*": 2700,
+			"brigandinehead-qing-steel*": 4700
+		}
+	},
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"op": "remove",
+		"path": "/behaviorsByType/*qing-iron/2/properties/protectionModifiers"
+	},
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"op": "remove",
+		"path": "/behaviorsByType/*qing-iron/2/properties/statModifiers"
+	},
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"op": "remove",
+		"path": "/behaviorsByType/*qing-meteoriciron/2/properties/protectionModifiers"
+	},
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"op": "remove",
+		"path": "/behaviorsByType/*qing-meteoriciron/2/properties/statModifiers"
+	},
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"op": "remove",
+		"path": "/behaviorsByType/*qing-steel/2/properties/protectionModifiers"
+	},
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"op": "remove",
+		"path": "/behaviorsByType/*qing-steel/2/properties/statModifiers"
+	},
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"op": "addmerge",
+		"path": "/class",
+		"value": "Item"
+	},
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"op": "addmerge",
+		"path": "/attributes",
+		"value": {
+			"clothesCategory": "armorhead"
+		}
+	},
+	{
+		"file": "fadynasties:itemtypes/wearable/dynasties/brigandinehead",
+		"dependsOn": [
+			{ "modId": "combatoverhaulfork" }
+		],
+		"op": "add",
+		"path": "/attributes/materialCountByType",
+		"value": {
+			"brigandinehead-*": 8
+		}
+	}
+]

@@ -1,0 +1,277 @@
+{
+	"code": "brigandinehead",
+	"variantgroups": [
+		{ "code": "version", "states": ["qing"] },
+		{ "code": "metal", "states": ["iron", "meteoriciron", "steel"] }
+	],
+	"maxstacksize": 1,
+	"attributes": {
+		"groundStorageTransform": {
+			"translation": { "y": 0.9, "z": 3.9, "x": -2.1 },
+			"rotation": { "y": 40, "z": -10, "x": -91 },
+			"scale": 2.45,
+			"origin": { "y": 0, "z": 0, "x": 0 }
+		}
+	},
+	"durabilityByType": { "*qing-iron": 3000, "*qing-meteoriciron": 3500, "*qing-steel": 4000 },
+	"renderAlphaTest": 0.25,
+	"storageFlags": 128,
+	"behaviorsByType": {
+		"*qing-iron": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "color1head", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color2head", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color3head", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["color1head-plain::color2head-plain::color3head-plain"] },
+					"skipvariants": []
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"color1head-plain::color2head-plain::color3head-plain": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/iron" }
+						},
+						"*": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/iron" },
+							"color1head": { "base": "facore:block/decorations/head/{color1head}" },
+							"color2head": { "base": "facore:block/decorations/head/{color2head}" },
+							"color3head": { "base": "facore:block/decorations/head/{color3head}" }
+						}
+					},
+					"shape": {
+						"color1head-plain::color2head-plain::color3head-plain": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinehead/qing/nonehead"
+						},
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinehead/qing/fancyhead"
+						}
+					},
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 1.60, "relativeProtection": 0.83 }
+					},
+					"statModifiers": {
+						"*": { "healingeffectivness": -0.10, "walkSpeed": -0.03, "rangedWeaponsSpeed": -0.08, "rangedWeaponsAcc": -0.04, "hungerrate": 0.10 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "sidehigh", "sidelow"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Color 1: {0}", "colorhead-{color1head}"],
+							"\u003cbr\u003e",
+							["Color 2: {0}", "colorhead-{color2head}"],
+							"\u003cbr\u003e",
+							["Color 3: {0}", "colorhead-{color3head}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "sidehigh", "sidelow"] }
+				}
+			}
+		],
+		"*qing-meteoriciron": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "color1head", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color2head", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color3head", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["color1head-plain::color2head-plain::color3head-plain"] },
+					"skipvariants": []
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"color1head-plain::color2head-plain::color3head-plain": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/meteoriciron" }
+						},
+						"*": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/meteoriciron" },
+							"color1head": { "base": "facore:block/decorations/head/{color1head}" },
+							"color2head": { "base": "facore:block/decorations/head/{color2head}" },
+							"color3head": { "base": "facore:block/decorations/head/{color3head}" }
+						}
+					},
+					"shape": {
+						"color1head-plain::color2head-plain::color3head-plain": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinehead/qing/nonehead"
+						},
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinehead/qing/fancyhead"
+						}
+					},
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 1.95, "relativeProtection": 0.84 }
+					},
+					"statModifiers": {
+						"*": { "healingeffectivness": -0.10, "walkSpeed": -0.03, "rangedWeaponsSpeed": -0.08, "rangedWeaponsAcc": -0.04, "hungerrate": 0.10 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "sidehigh", "sidelow"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Color 1: {0}", "colorhead-{color1head}"],
+							"\u003cbr\u003e",
+							["Color 2: {0}", "colorhead-{color2head}"],
+							"\u003cbr\u003e",
+							["Color 3: {0}", "colorhead-{color3head}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "sidehigh", "sidelow"] }
+				}
+			}
+		],
+		"*qing-steel": [
+			{
+				"properties": {
+					"collisionBox": { "y2": 0.3, "z1": 0, "x1": 0, "y1": 0, "z2": 1, "x2": 1 },
+					"layout": "Quadrants"
+				},
+				"name": "GroundStorable"
+			},
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "color1head", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color2head", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color3head", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["color1head-plain::color2head-plain::color3head-plain"] },
+					"skipvariants": []
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"color1head-plain::color2head-plain::color3head-plain": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/steel" }
+						},
+						"*": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/steel" },
+							"color1head": { "base": "facore:block/decorations/head/{color1head}" },
+							"color2head": { "base": "facore:block/decorations/head/{color2head}" },
+							"color3head": { "base": "facore:block/decorations/head/{color3head}" }
+						}
+					},
+					"shape": {
+						"color1head-plain::color2head-plain::color3head-plain": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinehead/qing/nonehead"
+						},
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinehead/qing/fancyhead"
+						}
+					},
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 4, "flatDamageReduction": 2.5, "relativeProtection": 0.87 }
+					},
+					"statModifiers": {
+						"*": { "healingeffectivness": -0.10, "walkSpeed": -0.03, "rangedWeaponsSpeed": -0.08, "rangedWeaponsAcc": -0.04, "hungerrate": 0.10 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"clothesCategory": { "*": "armorhead" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorhead" },
+						"disableElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "sidehigh", "sidelow"] }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Color 1: {0}", "colorhead-{color1head}"],
+							"\u003cbr\u003e",
+							["Color 2: {0}", "colorhead-{color2head}"],
+							"\u003cbr\u003e",
+							["Color 3: {0}", "colorhead-{color3head}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					},
+					"shapeIgnoreElements": { "*": ["hidehat", "Hood", "hoodupperover", "Hair tile upper part", "ponytailhigh", "ponytaillow", "Hair", "hair-uncovered", "sidehigh", "sidelow"] }
+				}
+			}
+		]
+	},
+	"heldTpIdleAnimation": "holdunderarm",
+	"fpHandTransform": {
+		"translation": { "y": -1.9, "z": -0.5, "x": 0.4 },
+		"rotation": { "y": -111, "z": -180, "x": 163 },
+		"scale": 2.15,
+		"origin": { "y": 1.7, "z": 0.5, "x": 0.5 }
+	},
+	"tpHandTransform": {
+		"translation": { "y": -2.2, "z": -0.5, "x": -0.82 },
+		"rotation": { "y": 169, "z": 30, "x": 18 },
+		"scale": 0.64,
+		"origin": { "y": 1.7, "z": 0.5, "x": 0.5 }
+	},
+	"guiTransform": {
+		"translation": { "y": 0, "z": 0, "x": 0 },
+		"rotation": { "y": -46, "z": -180, "x": -26 },
+		"scale": 2,
+		"origin": { "y": 1.72, "z": 0.5, "x": 0.6 }
+	},
+	"groundTransform": {
+		"translation": { "y": 0, "z": 0, "x": 0 },
+		"rotation": { "y": 0, "z": 0, "x": 0 },
+		"scale": 3.1,
+		"origin": { "y": 1.71, "z": 0.5, "x": 0.34 }
+	}
+}

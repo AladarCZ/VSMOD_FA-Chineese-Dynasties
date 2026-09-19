@@ -1,0 +1,246 @@
+{
+	"code": "brigandinebody",
+	"variantgroups": [
+		{ "code": "version", "states": ["qing"] },
+		{ "code": "metal", "states": ["iron", "meteoriciron", "steel"] }
+	],
+	"maxstacksize": 1,
+	"attributes": {},
+	"durabilityByType": { "*qing-iron": 3000, "*qing-meteoriciron": 3500, "*qing-steel": 4000 },
+	"renderAlphaTest": 0.25,
+	"storageFlags": 128,
+	"behaviorsByType": {
+		"*qing-iron": [
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "color1body", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color2body", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color3body", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["color1body-plain::color2body-plain::color3body-plain"] },
+					"skipvariants": []
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"color1body-plain::color2body-plain::color3body-plain": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/iron" }
+						},
+						"*": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/iron" },
+							"color1body": { "base": "facore:block/decorations/body/{color1body}" },
+							"color2body": { "base": "facore:block/decorations/body/{color2body}" },
+							"color3body": { "base": "facore:block/decorations/body/{color3body}" }
+						}
+					},
+					"shape": {
+						"color1body-plain::color2body-plain::color3body-plain": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinebody/qing/nonebody"
+						},
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinebody/qing/fancybody"
+						}
+					},
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 1.60, "relativeProtection": 0.83 }
+					},
+					"statModifiers": {
+						"*": { "healingeffectivness": -0.10, "walkSpeed": -0.03, "rangedWeaponsSpeed": -0.08, "rangedWeaponsAcc": -0.04, "hungerrate": 0.10 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"footStepSound": { "*": "game:wearable/plate*" },
+					"clothesCategory": { "*": "armorbody" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorbody" }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Color 1: {0}", "colorbody-{color1body}"],
+							"\u003cbr\u003e",
+							["Color 2: {0}", "colorbody-{color2body}"],
+							"\u003cbr\u003e",
+							["Color 3: {0}", "colorbody-{color3body}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					}
+				}
+			}
+		],
+		"*qing-meteoriciron": [
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "color1body", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color2body", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color3body", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["color1body-plain::color2body-plain::color3body-plain"] },
+					"skipvariants": []
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"color1body-plain::color2body-plain::color3body-plain": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/meteoriciron" }
+						},
+						"*": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/meteoriciron" },
+							"color1body": { "base": "facore:block/decorations/body/{color1body}" },
+							"color2body": { "base": "facore:block/decorations/body/{color2body}" },
+							"color3body": { "base": "facore:block/decorations/body/{color3body}" }
+						}
+					},
+					"shape": {
+						"color1body-plain::color2body-plain::color3body-plain": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinebody/qing/nonebody"
+						},
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinebody/qing/fancybody"
+						}
+					},
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 1.60, "relativeProtection": 0.83 }
+					},
+					"statModifiers": {
+						"*": { "healingeffectivness": -0.10, "walkSpeed": -0.03, "rangedWeaponsSpeed": -0.08, "rangedWeaponsAcc": -0.04, "hungerrate": 0.10 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"footStepSound": { "*": "game:wearable/plate*" },
+					"clothesCategory": { "*": "armorbody" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorbody" }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Color 1: {0}", "colorbody-{color1body}"],
+							"\u003cbr\u003e",
+							["Color 2: {0}", "colorbody-{color2body}"],
+							"\u003cbr\u003e",
+							["Color 3: {0}", "colorbody-{color3body}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					}
+				}
+			}
+		],
+		"*qing-steel": [
+			{
+				"name": "AttributeRenderingLibrary.GenerateCreativeStacks",
+				"properties": {
+					"variantgroups": [
+						{ "code": "color1body", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color2body", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] },
+						{ "code": "color3body", "states": ["red", "rose", "green", "pine", "black", "blue", "navy", "brown", "white", "purple", "pink", "burgundy", "orange", "yellow", "gray", "plain"] }
+					],
+					"creativeinventory": { "forgottenarmory": ["color1body-plain::color2body-plain::color3body-plain"] },
+					"skipvariants": []
+				}
+			},
+			{
+				"name": "AttributeRenderingLibrary.Wearable",
+				"properties": {
+					"textures": {
+						"color1body-plain::color2body-plain::color3body-plain": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/steel" }
+						},
+						"*": {
+							"seraph": { "base": "game:block/transparent" },
+							"metal": { "base": "fadynasties:armor/entity/dynasties/base/brigandine/qing/steel" },
+							"color1body": { "base": "facore:block/decorations/body/{color1body}" },
+							"color2body": { "base": "facore:block/decorations/body/{color2body}" },
+							"color3body": { "base": "facore:block/decorations/body/{color3body}" }
+						}
+					},
+					"shape": {
+						"color1body-plain::color2body-plain::color3body-plain": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinebody/qing/nonebody"
+						},
+						"*": {
+							"base": "fadynasties:entity/armor/dynasties/brigandinebody/qing/fancybody"
+						}
+					},
+					"protectionModifiers": {
+						"*": { "highDamageTierResistant": true, "protectionTier": 3, "flatDamageReduction": 1.60, "relativeProtection": 0.83 }
+					},
+					"statModifiers": {
+						"*": { "healingeffectivness": -0.10, "walkSpeed": -0.03, "rangedWeaponsSpeed": -0.08, "rangedWeaponsAcc": -0.04, "hungerrate": 0.10 }
+					},
+					"visibleDamageEffect": { "*": true },
+					"footStepSound": { "*": "game:wearable/plate*" },
+					"clothesCategory": { "*": "armorbody" },
+					"defaultProtLoss": {
+						"*": { "perTierRelativeProtectionLoss": [0.03, 0.15], "perTierFlatDamagereductionLoss": [0.1, 0.2] }
+					},
+					"STFA_attachableToEntity": {
+						"categoryCode": { "*": "armorbody" }
+					},
+					"description": {
+						"*": [
+							"-----------------------------",
+							"\u003cbr\u003e",
+							["Color 1: {0}", "colorbody-{color1body}"],
+							"\u003cbr\u003e",
+							["Color 2: {0}", "colorbody-{color2body}"],
+							"\u003cbr\u003e",
+							["Color 3: {0}", "colorbody-{color3body}"],
+							"\u003cbr\u003e",
+							"-----------------------------",
+							"\u003cbr\u003e"
+						]
+					}
+				}
+			}
+		]
+	},
+	"heldTpIdleAnimation": "holdunderarm",
+	"fpHandTransform": {
+		"translation": { "y": -1.2, "z": -0.5, "x": 0.4 },
+		"rotation": { "y": -111, "z": -180, "x": 163 },
+		"scale": 2.15,
+		"origin": { "y": 1.6, "z": 0.5, "x": 0.5 }
+	},
+	"tpHandTransform": {
+		"translation": { "y": -1.9, "z": -0.5, "x": -1 },
+		"rotation": { "y": -168, "z": 94, "x": 97 },
+		"scale": 0.67,
+		"origin": { "y": 1.5, "z": 0.5, "x": 0.5 }
+	},
+	"guiTransform": {
+		"translation": { "y": 0, "z": 0, "x": 3 },
+		"rotation": { "y": -46, "z": -180, "x": -26 },
+		"scale": 1.37,
+		"origin": { "y": 1.11, "z": 0.5, "x": 0.6 }
+	},
+	"groundTransform": {
+		"translation": { "y": 0, "z": 0, "x": 0 },
+		"rotation": { "y": 0, "z": 0, "x": 0 },
+		"scale": 3.1,
+		"origin": { "y": 1.12, "z": 0.5, "x": 0.34 }
+	}
+}
